@@ -71,7 +71,9 @@
 
 | 第 054 期 | 2026-12-02 | ✅ | ✅ | 云端定时任务；30 条选题（核心 A9/B3/C3/D4/E1 表含 7 SKU = 20，背景 F5/G2/H3 = 10，🔴重点 8 条，检索 26 次：A–E 19 / F–H 7）；三条主线：①**CP 侧 TV App 形态密集换版**——Disney+ 与 Hulu 完全统一 App 12-01 正式落地（100+ 直播频道 + DVR + Starz/Paramount+ 附加包，Hulu 独立 App 暂保留），Netflix TV 端一个月内第四个实验「Choosing」（情绪卡场景直入、9 市场 TV-only 灰度、人工策展 vs AI Discover 机器生成）+ 云游戏战略聚焦 TV（TV 玩法占 57%/870M 会话、手柄 App 4800 万下载、官方仍拒绝实体手柄）+ 12-11 Fury vs Joshua 全球直播（TikTok 预赛流分流）+ Home of Anime 全球专区；②**DRM 通路代际切换窗口开启**——三星 Seller Office 表单披露 Tizen 自 2027 机型起弃用 PlayReady（2026 及更早可用，官方建议迁移 Widevine），叠加 Widevine Cloud License Service 2027-04-13 关停 / 2027-02 getcontentkey 先行关停、PlayReady .NET 8 Server SDK 11-10 已 EOL；③**低端配置与外设能力双线演进**——Redmi A55 2027 一级能效版 4K+标称 165Hz 压进 1.5GB+32GB/¥1599（MEMC 仅 4K@60Hz、全 HDMI 2.0，上期 54.1 待验证项初步闭合）、创维 50A3F「144Hz 宣称 vs 参数区缺失+HDMI 2.0×2」口径冲突、WebHID 正式落地 Android Chrome 158+/Android 17（WebView 除外）。另：Samsung TV Plus「Jimmy Fallon TV」12-02 美区上线（FAST 首次深夜秀次日达、Samsung 设备独占）；Chrome 159 Early Stable 推送、Tizen 代差约 29 版（Tizen 11.0 milestone 连续多期未公开）；存量 Tizen 兼容性实证（Tizen 5.5=Cr69/:focus-visible 等失效、6.5=Cr85/color-mix 24 处不可用）；卡萨帝壁画 M70 称全球首个星闪指向遥控电视；背景面 Counterpoint Q3'26 三星 14% 守第一/海信 13% 重回第二/LG 10% 追平 TCL 且唯一同比增长（TV 业务转正、ASP +10.6%）、Omdia Q3 出货 49.9M -5.0% + Mini LED 份额 17%（+162%）+ Roku OS 份额回升 7.5%（低内存叙事）、洛图称 12 月 55"+ 面板 +$2–5 vs TrendForce/Union 称 12 月持稳 1 月或涨（口径冲突并列）、豆包大模型服务八成国内头部电视厂商（双 11 抖音电商破亿）、Gemini 4 Carbon/Argon API 12-01 起翻倍至 $4/$20。 **交付核对（核对时间 2026-12-02 06:19 CST）**——GitHub Pages 首页 ✅（HTTP 200）、报告详情页 ✅（HTTP 200，标题已确认为第 054 期）；Contents API 推送：报告 201 ✅、索引 200 ✅、台账本条 ✅（重试 2 次后成功，首次 502 为瞬时故障）；163 SMTP 邮件 ✅（SEND_OK，发往 yanqing.lu@samsung.com，含 HTML 附件）。**已知交付风险**：无。 |
 
-**下一期期号：第 055 期**（若本表已更新到更晚日期，请以表内最大期号 +1 为准）
+| 第 055 期 | 2026-12-03 | ⏳ | ⏳ | 云端定时任务；32 条选题（核心 A9/B4/C3/D3/E5 表含 7 SKU = 24，背景 F3/G2/H3 = 8，🔴重点 8 条，检索 27 次：A–E 19 / F–H 8）；三条主线：①**CP 侧「专区/直播」双线并进**——Netflix「Home of Anime」动漫专区全球上线、BBC CBeebies 少儿专区上线 Samsung TV Plus、12-11 Fury vs Joshua 直播压测倒计时一周、Disney+ 完成 Hulu + Live TV 完全合并；②**Web 引擎与安全**——Chrome 158 单次修复 229 个漏洞（21 Critical，AI 辅助挖掘占比上升），webOS 26=Chromium 132 vs Tizen=M85 代差持续，OS 内存需求成为 TV 端竞争力变量；③**三星 2027 信号**——TVi Core/Pro/Ultra 商标曝光 + 内置摄像头 AI TV 传闻 + Gemini 4 Live 0.39s 响应抬升语音交互门槛。 |
+
+**下一期期号：第 056 期**（若本表已更新到更晚日期，请以表内最大期号 +1 为准）
 
 
 
@@ -147,6 +149,28 @@
 
 
 | 第 053 期 | 2026-12-01 | ✅ | ✅ | 云端定时任务；28 条选题（核心 A9/B5/C4/D3/E1 表含 6 SKU = 22，背景 F3/G2/H2 = 7，🔴重点 5 条，检索 27 次：A–E 21 / F–H 4）；三条主线：①**CP 侧 AI 与儿童专区双线推进**——Netflix 首次公开 AI Discover 电视端智能层工程细节（LLM 接推荐系统、计划验证先行、MemberLLM 预生成口味摘要、美区英语 TV 端小范围灰度且无自由文本输入），BBC CBeebies 专区 12-02 登陆 Netflix 五国（英/爱/美/加/澳、首批 24 档节目、BBC iPlayer 保留全库）；12 月直播档期排满（12-11 Fury vs Joshua、12-25/26 NFL 圣诞双场、12-12 WWE Wrestlepalooza、12-28 Six Kings Slam）；YouTube「玻璃质感」UI 改版走服务端下发（老机型无法锁版本回避、低端 GPU 合成性能风险）；Coupang Play NBA 约 300 场 Full HD + multiview + 多音轨切换；TVING 首次盈利（营收 1407 亿韩元）且与 Wavve 合并谈判推进、FTC 价格冻结 2026-12-31 到期。②**Web 引擎代差实证与上游节奏**——Chrome 159 Stable 上线（Win/Mac 159.0.8154.33/.34、Linux 线 158.0.8127.88/.89），Chrome 158 单次修复 204 项漏洞（6 Critical 集中 GPU/ANGLE/Media）；Chrome 158 新增 :playing/:paused/:buffering 媒体伪类与 Android WebHID；Tizen 6.5 = Chromium 85 一手实证（top-level await 黑屏、color-mix 需 Cr111）与 webOS 4 = Cr53；Fire TV DPR=4 撑爆 130MB backing store 的渲染预算教训；Qt WebEngine 153/154 第三方漏洞通告（Qt 6.11.3 修复）。③**DRM/codec 门槛与低端机型**——cbcs 多 DRM 打包机型门槛全景（PlayReady PK 4.0 起可选 CBC、LG webOS 5.0 起 PR4.0、Widevine cbcs 需 Android 7.x+/智能 TV，「同内容禁 CTR+CBC 同密钥」红线）；Widevine CDM 变更击穿 CoreBOX 类低端盒子（Netflix/Disney+ 全不可播）；联发科 Pentonic 1000（HEVC/AV1/AVS3/VVC）与 MT9655/MT9681（4K165、1.53TOPS、HDMI 2.1b、Wi-Fi 7）规格更新，VVC 硬解下沉中高端档。E 区 6 SKU：REDMI A55 2027 一级能效版（55" 4K 165Hz 宣称/1.5GB+32GB/五核 A55/HDMI 2.0×2/澎湃 OS 4/首发 ¥1599）领衔，Redmi L50RB-RA（2GB+32GB/四核 A35/76% DCI-P3/¥1499）、Redmi L75RC-AP（3GB+64GB/288Hz 口径冲突延续/¥4499）、海尔 65H5D（2GB+64GB/165Hz 口径冲突/¥2699）、雷鸟鹏7 Plus 55S78A Plus（五核 A55/HDMI 2.1×4）、长虹 50D4P-G1（¥1359 补贴爆款）。背景面：Counterpoint Q3'26 三星 14% 居首（海信 13% 回升第二、TCL/LG 10% 并列、Walmart 6%，三星 M 系列入门 Mini LED + VD 转向软件与平台）；存储占电视 BOM 升至 6–7%（DDR5 现货 +300%）、Q4 电视面板总成本环比 +4~7%（国金证券）、创维 75A3D 涨价样本（单台 +200–500 元）；WebMCP 草案（W3C Web ML CG、Apple 反对）与 Interop 2027 选题；OpenRouter 周调用 252T token（中国模型 11.9 倍于美国、DeepSeek V4.1-Flash 单周 100T）。**交付核对 ✅（二次回写完成）**——GitHub 四文件全部落盘：reports/daily-briefing-2026-12-01.html HTTP 201 新建；index.html HTTP 200 更新（053 条目入档、052 去最新徽标、归档 42→43）；state/tracking.md HTTP 200 更新（首次 PUT 因 sha 缺失 422，补带 sha PUT 成功）；reports/daily-briefing-2026-11-26.html HTTP 200（staging 残留旧文件被重传，内容未变）。Pages 校验 ✅：首页与 /reports/daily-briefing-2026-12-01.html 均返回 200（前 2 轮 000 网络抖动，第 3 轮通过）。邮件 ✅：163 SMTP_SSL 直发 yanqing.lu@samsung.com，主题「每日情报日报 2026-12-01 · TV / CP / Web / Media / AI」，HTML 附件 + 摘要正文 + Pages 链接，第 1 次尝试即送达。 |
+## 下期跟踪清单（第 055 期续）
+
+> 由 第 055 期 线索生成，供 第 056 期 优先核验。**核验前不得作为规划输入。**
+
+### 56.1 本期新增待验证（第 055 期）
+
+- **【CP / 直播】12-11 Fury vs Joshua Netflix 直播 TV 端实测复盘**：直播入口位、播放器稳定性、预加载与并发峰值；12-25/26 NFL 圣诞双场为下一个压测峰值（结转自第 053/054 期，本期进入压测倒计时一周）。
+- **【CP / 换版】Disney+ Hulu + Live TV 完全合并后的 TV 端回归**：单 App 单账单落地节奏、100+ 直播频道 Guide 交互在 1GB/2GB 机型的性能回归、Hulu 独立 App 下架时间表。
+- **【CP / 专区】Netflix「Home of Anime」TV 端入口位与转化**：全球上线的首页行排布、与 AI Discover 的联动；BBC CBeebies 专区在 Samsung TV Plus 的频道阵容与使用数据。
+- **【Web / 安全】Chrome 158 的 229 项修复（21 Critical）对 TV 引擎基线的回灌节奏**：AI 辅助漏洞挖掘占比上升后的 CVE 供给曲线；webOS 26=Chromium 132 vs Tizen=M85 代差是否进一步拉大。
+- **【E / 复核】Redmi X85 165Hz 原生值官方规格书复核**（本期仍为宣传口径 vs 实测口径冲突并列）；E 区其余 SKU 刷新率/内存口径冲突收敛情况。
+- **【成本】12 月面板结算价落地幅度**：12 月涨价 vs 持平双口径，以 12 月上旬实际报价收敛；存储涨价对入门 4K BOM 的传导。
+
+### 56.2 结转待验证（第 054 期及更早）
+
+- **【DRM / 最高优先级】Tizen 2027 机型起弃用 PlayReady 的内部确认**（结转第 054 期）：Seller Office 表单口径需官方文档/组织内渠道二次确认；2027 款 4K 的 DRM 基线与 Widevine CLS 2027-04-13 关停时间表交叉验证。
+- **【合规】广电 17/18 号令 11-27 生效落地实测**：各品牌「开机进直播 / 免费专区 / 一键切换信源」合规版本与投诉答复时效（结转第 052–054 期）。
+- **【CP / 灰度】Netflix「Choosing」9 市场 TV 灰度**：是否扩区、与 AI Discover 的并存关系（结转第 054 期）。
+- **【市场】CES 2027 前的 2027 产品线信号**：TVi Core/Pro/Ultra 商标归属与命名体系、内置摄像头 AI TV 传闻（均未经官方证实，禁作为规划输入）；ESPN 4K HDR TV 端机型名单。
+- **Tizen 11.0 Chromium milestone（连续多期无公开数字）**：维持内部求证通道。
+- **【CP / FAST】Samsung TV Plus「Wrapped in Wonder」假日档数据**与新增频道扩张清单（结转第 052/054 期）。
+
 ## 下期跟踪清单（第 054 期续）
 
 > 由 第 054 期 线索生成，供 第 055 期 优先核验。**核验前不得作为规划输入。**
