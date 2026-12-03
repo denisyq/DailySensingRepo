@@ -69,11 +69,7 @@
 | 第 035 期 | 2026-11-06 | ✅ | ✅ | 云端定时任务；29 条选题（核心 A8/B4/C3/D1/E1 = 17，背景 F5/G3/H4 = 12，🔴重点 7 条，E 区 7 SKU）；三条主线：①**Xbox Cloud Gaming 双预览同日官宣**——手机当手柄（Samsung/LG/Fire TV/VIDAA 名单内、扫码浏览器方案，全球灰度）+ Cloud Connect（Xbox Nano $49.99 Wi-Fi 直连云端，美国预览），上期「Xbox Nano 未证实」正式闭合，Tizen 云游戏入口价值与手柄认证策略需重估。②**Chrome 157 Stable 213 修复 / 7 Critical**——4 个在 GPU 渲染路径（Dawn×2/ANGLE/WebGL），Prerender/Geometry 两个 UAF 由 Anthropic 研究员提交（AI 辅助漏洞挖掘批量出现）；Electron 45.2.3=Cr156.0.8078.80、46-alpha.6=Cr159；Tizen 11.0 里程碑连续第 10 期无公开数字，升级为内部求证。③**Edge 157 Gamepad 原始输入 OT 落地 + 星闪国标双落地**——gamepadrawinputchanged Origin Trial 开放注册（上期跟踪项闭合）；星闪 15 项 GB/T 48336 国标批准（2027-04-01 实施）+ 星闪 3.0 发布，与广电单电源通用遥控器（11-27 细则）叠加。背景面：三星 Q3 影像显示+生活家电营业亏损 2000 亿韩元、BOE 占三星 LCD 采购 12.3% 翻倍（CSOT 20.4%）、TrendForce 11 月面板全尺寸持平但 Q4 面板成本 +4~7%、海信视像存货 +49.9% 备货、Kimi K3.1 Pro 开源/Gemini Omni 1.2 Flash/腾讯 Hy4 三连发。E 区 7 SKU（Redmi A55 双配 ¥2077/¥1519、A50 ¥1857、Vidda 75VX1S ¥3038.82/75VR1T ¥2678.18/R Pro 100" ¥5596.45、雷鸟鹏6SE 75F295C ¥2380.52，均商品页参数未经实测） **交付核对（核对时间 2026-11-06 06:1x CST）**——Contents API 推送为 报告 201 新建 / 索引 200 更新 / 台账 200 更新（tracking.md 首次 PUT 因 sha 获取瞬时失败 422，手动补 sha 重推 200）；GitHub Pages 首页 ✅（200）、报告详情页 ✅（200，第 3 次轮询约 50 秒返回，期间 index 出现一次 502 瞬态后恢复）；163 SMTP 邮件 ✅（SMTP_SSL 465 一次成功 SEND_OK，收件人 yanqing.lu@samsung.com，主题「每日情报日报 2026-11-06 · TV / CP / Web / Media / AI」，HTML 附件 43787 字节）。**已知交付风险**：无。 |
 | 第 036 期 | 2026-11-07 | ✅ | ✅ | 云端定时任务；34 条选题（核心 A6/B5/C3/D2/E4 = 20，背景 F5/G3/H6 = 14，🔴重点 6 条，E 区 9 SKU）；三条主线：①**Fox 完成 $22B 收购 Roku（11-06 交割）**——Roku Channel+Tubi+Fox One/Fox Nation 合流，「OS+内容+FAST 广告」一体平台成立，Tizen 上 FAST 类 CP 竞价与广告库存格局面临重排。②**LG webOS 26 固件 43.21.71 开始向 2022–2026 机型推送**——AI Concierge 进系统层、升级不可回滚、破坏 ISF 校准工作流；同期 Xbox Cloud Gaming「手机当手柄」全球预览媒体跟进扩大（三星在支持名单），Tizen 11.0 Chromium 里程碑连续第 11 期无公开数字（维持内部求证）。③**AI 供给侧密集落地 + Agent 叙事全面上 TV**——GPT-6 Cyber（11-05）、Gemini Omni 1.2 Flash（15s 视频 $0.07/s）、Kimi K3.1 Pro 开源、DeepSeek Harness 1.54M DAU+Creator Mode、Nvidia Cosmos 3 开源；产业侧 Alibaba×Hisense 全栈合作升级到「Agent-defined TV」（11-04 签署）、中国移动灵犀家庭智能体进电视（31 省/约 1 亿家庭，11-06）、长虹云帆 AI+30 智能体、TCL 超级大智能体。背景面：奥维睿沃 Q3 全球 TV 出货 52.9M -3.2%（TCL 22.3M +7.2% 逼近三星 25.4M +0.4%）、TrendForce 11 月面板全线持平（65" $173）、海信视像 Q3 净利 +13%/Mini LED 出货 +42%、国补 15%/封顶 1500/12-31 截止。E 区 9 SKU（Vidda R55/R65 ¥1499/¥1999、Redmi A50 2025 ¥1547/144Hz、Vidda 40VR1SD ¥762、雷鸟 65R69B ¥2839.77 与创维 75A5F Mini ¥2913 均 Mini LED、创维 A3F 75" ¥2798 与 TCL V8M Pro 75" ¥3410 均 2+64GB、创维 65A4H ¥2154.92、Vidda 85VR1S 国补后 ¥3689/180Hz/双 HDMI2.1，均商品页快照未经实测） **交付核对（核对时间 2026-11-07 06:1x CST）**——Contents API 推送 4 文件全成：报告 201 新建 / 索引 200 / 台账 200 / 1106 报告 200 （publish-github.sh 一次通过，sha 提取未复现 grep 问题）；GitHub Pages 首页 ✅（200，第 1 次轮询即 200）、报告详情页 ✅（200，第 3 次轮询约 50 秒返回）；163 SMTP 邮件 ✅（SMTP_SSL 465 一次成功 SEND_OK，收件人 yanqing.lu@samsung.com，主题「每日情报日报 2026-11-07 · TV / CP / Web / Media / AI」，HTML 附件 47515 字节）。**已知交付风险**：无。 |
 
-| 第 054 期 | 2026-12-02 | ✅ | ✅ | 云端定时任务；30 条选题（核心 A9/B3/C3/D4/E1 表含 7 SKU = 20，背景 F5/G2/H3 = 10，🔴重点 8 条，检索 26 次：A–E 19 / F–H 7）；三条主线：①**CP 侧 TV App 形态密集换版**——Disney+ 与 Hulu 完全统一 App 12-01 正式落地（100+ 直播频道 + DVR + Starz/Paramount+ 附加包，Hulu 独立 App 暂保留），Netflix TV 端一个月内第四个实验「Choosing」（情绪卡场景直入、9 市场 TV-only 灰度、人工策展 vs AI Discover 机器生成）+ 云游戏战略聚焦 TV（TV 玩法占 57%/870M 会话、手柄 App 4800 万下载、官方仍拒绝实体手柄）+ 12-11 Fury vs Joshua 全球直播（TikTok 预赛流分流）+ Home of Anime 全球专区；②**DRM 通路代际切换窗口开启**——三星 Seller Office 表单披露 Tizen 自 2027 机型起弃用 PlayReady（2026 及更早可用，官方建议迁移 Widevine），叠加 Widevine Cloud License Service 2027-04-13 关停 / 2027-02 getcontentkey 先行关停、PlayReady .NET 8 Server SDK 11-10 已 EOL；③**低端配置与外设能力双线演进**——Redmi A55 2027 一级能效版 4K+标称 165Hz 压进 1.5GB+32GB/¥1599（MEMC 仅 4K@60Hz、全 HDMI 2.0，上期 54.1 待验证项初步闭合）、创维 50A3F「144Hz 宣称 vs 参数区缺失+HDMI 2.0×2」口径冲突、WebHID 正式落地 Android Chrome 158+/Android 17（WebView 除外）。另：Samsung TV Plus「Jimmy Fallon TV」12-02 美区上线（FAST 首次深夜秀次日达、Samsung 设备独占）；Chrome 159 Early Stable 推送、Tizen 代差约 29 版（Tizen 11.0 milestone 连续多期未公开）；存量 Tizen 兼容性实证（Tizen 5.5=Cr69/:focus-visible 等失效、6.5=Cr85/color-mix 24 处不可用）；卡萨帝壁画 M70 称全球首个星闪指向遥控电视；背景面 Counterpoint Q3'26 三星 14% 守第一/海信 13% 重回第二/LG 10% 追平 TCL 且唯一同比增长（TV 业务转正、ASP +10.6%）、Omdia Q3 出货 49.9M -5.0% + Mini LED 份额 17%（+162%）+ Roku OS 份额回升 7.5%（低内存叙事）、洛图称 12 月 55"+ 面板 +$2–5 vs TrendForce/Union 称 12 月持稳 1 月或涨（口径冲突并列）、豆包大模型服务八成国内头部电视厂商（双 11 抖音电商破亿）、Gemini 4 Carbon/Argon API 12-01 起翻倍至 $4/$20。 **交付核对（核对时间 2026-12-02 06:19 CST）**——GitHub Pages 首页 ✅（HTTP 200）、报告详情页 ✅（HTTP 200，标题已确认为第 054 期）；Contents API 推送：报告 201 ✅、索引 200 ✅、台账本条 ✅（重试 2 次后成功，首次 502 为瞬时故障）；163 SMTP 邮件 ✅（SEND_OK，发往 yanqing.lu@samsung.com，含 HTML 附件）。**已知交付风险**：无。 |
-
-| 第 055 期 | 2026-12-03 | ✅ | ✅ | 云端定时任务；32 条选题（核心 A9/B4/C3/D3/E5 表含 7 SKU = 24，背景 F3/G2/H3 = 8，🔴重点 8 条，检索 27 次：A–E 19 / F–H 8）；三条主线：①**CP 侧「专区/直播」双线并进**——Netflix「Home of Anime」动漫专区全球上线、BBC CBeebies 少儿专区上线 Samsung TV Plus、12-11 Fury vs Joshua 直播压测倒计时一周、Disney+ 完成 Hulu + Live TV 完全合并；②**Web 引擎与安全**——Chrome 158 单次修复 229 个漏洞（21 Critical，AI 辅助挖掘占比上升），webOS 26=Chromium 132 vs Tizen=M85 代差持续，OS 内存需求成为 TV 端竞争力变量；③**三星 2027 信号**——TVi Core/Pro/Ultra 商标曝光 + 内置摄像头 AI TV 传闻 + Gemini 4 Live 0.39s 响应抬升语音交互门槛。 |
-
-**下一期期号：第 056 期**（若本表已更新到更晚日期，请以表内最大期号 +1 为准）
+**下一期期号：第 036 期**（若本表已更新到更晚日期，请以表内最大期号 +1 为准）
 
 
 
@@ -93,8 +89,6 @@
   Amazon Luna 兼容表中 Switch Pro 的「2023+ TV 软件」条件说明外设能力随 Tizen 版本分层，对外口径必须按机型年区分；
   Kimi K3.1 Pro 参数存在「3 万亿（官方/媒体）」与「2.8T total / 104B active（AA 榜）」两种口径，需并列；
   TCL 运存 4GB→3GB 为社区实测单源，未获厂商确认，仅作降本趋势佐证，不作产品定义输入。
-
-- 第 049 期（2026-11-20）：**邮件发送失败**——163 SMTP_SSL 465 连续两次 535 authentication failed（按约定重试上限 2 次后停止），授权码疑似被吊销或失效；备用 agent-mail MCP（mcp__agent-mail__SendMessage / agent_mail_upload_attachment）经 ToolSearch 检索不存在于执行环境，~/.agentmail/ 配置目录亦不存在，备用通道不可用。GitHub 发布正常（Pages 首页与详情页均 200），用户可通过 https://denisyq.github.io/DailySensingRepo/reports/daily-briefing-2026-11-20.html 查看本期日报。另：发布时误将 2 个 staging 缓存文件（index.html.remote / state_tracking.md.remote）传入仓库根目录，已 DELETE 清理（均 200）。**告警推送不可用：**PushNotification 工具经 ToolSearch 精确与关键词检索均不存在于本执行环境，按降级约定在台账记录并以最终回复首行「⚠️ 交付异常」承载告警内容。
 
 - 第 027 期（2026-10-28）：云端定时任务，交付核对结果（核对时间 2026-10-28 06:2x CST）——
   GitHub Pages 首页 ✅（200 / 36853B，共 27 期）、报告详情页 ✅（200 / 80578B，推送后首次轮询即返回 200）；
@@ -141,201 +135,28 @@
 
 | 第 046 期 | 2026-11-17 | ✅ | ✅ | 云端定时任务；35 条选题（核心 A8/B5/C3/D3/E6 = 25，背景 F4/G3/H3 = 10，🔴 重点 6 条，检索 27 次：A–E 20 / F–H 7）；三条主线：①**Netflix 12-11 Fury vs Joshua 直播垫场全卡敲定（Wilder vs Opetaia 联合主赛）+ Games on TV 派对游戏 11-17 落地日**——Hearn 批评无本土拳手、门票 1 小时售罄/50 万人排队、主赛凌晨 1 点入场适配美国观众；TV 端进入 12 月「直播三连」压测窗口（11-25 NFL → 12-11 拳赛 → 12-25 NFL）；Scrabble Shake-Up / Scattergories Party 11-17 上线（手机即手柄路线固化，TV 端入口与机型矩阵待实测）。②**TrendForce Q3 全球 TV 出货 4,794 万台（环比 +2.8%/同比 -3.6%）+ Mini LED/RGB Mini LED 格局 + 黑五价格战全景**——三星 840 万（-1.9%）第一、TCL 748 万（+1.1%）第二、海信 745 万（-2.7%）第三（差 3 万台）；全年预计 1.9348 亿台 -1.4%、2027 预计 1.9117 亿台 -1.2%（存储涨价延续）；Mini LED 2,878 万台 +116%（三星重返第一 26%、LG +800% 至 175 万台）；RGB Mini LED 破 200 万台、海信 33% vs Omdia 47% 口径冲突并列；黑五：LG B6E 55 吋 $699.99 / B6 48 吋 $599.99、三星 S85H 65 吋 $899.99、Frame Pro 65 吋 $1,499.99、S95H 65 吋 $2,299.99、Walmart 55 吋 Mini LED $298、98 吋 TCL $898、R85H Micro RGB 英国 £1,299 创纪录。③**Chrome CVE-2026-125350（libxslt 9 行 double-free）CISA KEV 修复截止 11-24 + 11-17 XSLT 移除进 Stable**——Edge Android 157.0.4341.53 已回迁、Edge 桌面待跟进、CVE-2026-125346 同批修复；Chrome 159 进 Beta；Tizen 11.0 Chromium milestone 连续第 14 期未获公开数字；GameFace 2.2.13 加固清单可移植 TV overlay 评估。另：星闪家电上海 OpenLab 投运（联盟第 4 家实验室、国标 2027-04-01 实施、电视指向遥控列三大方向、今年家电星闪芯片出货超 4,000 万颗）；Xbox 手机当手柄 TV 测试（11-4 起）+ 云时长购买包 11-11 上线（$3.99/10h 不过期）+ GTA6 11-19 云游玩 Xbox One；Pluto×Warner Bros. 五部库剧首进免费流媒体（Two and a Half Men 11-20 起，VOD 观看 +70%、库内容占全美电视消费 60%）；Peacock 移动端大改版（竖屏 Clips/AI 搜索/Franchise Hubs/动态横竖屏播放器，测试至 2027 初，TV 端未披露）；韩国 CP 榜单：TVING 畅销榜第 2 / Coupang Play 第 6 / Wavve 第 10；codec 基线：AV1 认证大屏 2023 起近 100%、VVC 消费级罕见（Dimensity 9600 Pro 手机首发、Android 17 平台级引入）；面板 11 月全尺寸持平（65" $173/55" $123/43" $63/32" $35）、Q4 采购环比 -5%、康宁玻璃 +15%/驱动 IC +10-20%、12 月涨价预期 vs TrendForce 持平口径冲突并列；TCL 赵军：存储涨价压制 OLED 屏设备下游需求。E 区 6 SKU 快照（商品页参数，未经实测）：Redmi A Pro 43 国补后 ¥1274.15（3+64GB）、L55RB-RAE 144Hz 2+32GB 无 HDMI2.1 仅 2.4G Wi-Fi ¥1749、L50RB-RA 2GB ¥1799、Vidda 55V1KD-R 1.5GB+32GB HDMI2.1×2 ¥1689、43VR1S-PRO 分辨率口径冲突（京东页全高清 vs 4K 宣传，延续 LED/OLED 冲突）、康佳 J50ES 32 吋国补后 ¥2335 定价口径疑异；千元档 43 吋横评：EA43/43E2F/43L8F 均 1–1.5GB 档。背景：W3C RDF 1.2 Concepts 与 WASM Web API 2 同日进 CRD（11-16）；WebMCP 站长实操扩散（document.modelContext、Chrome 149+/Edge OT）；IETF MoQ transport-23 IANA 预审；AI 一周：Qwen4-Max 正式上架（11-15/16）、Gemini 4 Hydrogen 接管 Search、Carbon API $2/$10、Claude Fable 5.2/Mythos 5.2、Muse Ember、ERNIE-5.5-Flash、LongCat-2.5（Terminal Bench 88.4）；ChatGPT Wallet 智能体代付（US Pro 18+）+ 微软 M365 全球中断（11-13~14）；端侧 TV AI：TCL 超级大智能体四维布局（海外接 Gemini/国内伏羲）、海信 JUOS 获信通院大屏 L3 认证（意图识别 >95%、首字 <175ms）、Anthropic 红队警示山寨 Android TV 盒子可成小模型自复制宿主（Kimwolf 已感染 200 万+台）。**交付核对（核对时间见下）**——Contents API 推送：报告 201 新建 / 索引 200（发布脚本一次通过）；GitHub Pages 首页与详情页经 5 轮轮询均 200（前 2 轮详情页 503，为构建传播延迟）；163 SMTP 邮件 ✅（SMTP_SSL 465 一次成功 SEND_OK，收件人 yanqing.lu@samsung.com，主题「每日情报日报 2026-11-17 · TV / CP / Web / Media / AI」，含 HTML 附件）。**已知交付风险**：无 |
 | 第 047 期 | 2026-11-18 | ✅ | ✅ | 云端定时任务；46 条选题（核心 A8/B7/C7/D4/E10 SKU = 36，背景 F3/G3/H4 = 10，🔴 重点 11 条，检索 30 次：A–E 26 / F–H 4）；三条主线：①**Chrome 158 stable 发布（204 项修复含 6 Critical）+ WebHID 首次登陆 Android**——Media 缓冲区溢出 CVE-2026-131060 + Chromecast UAF CVE-2026-130943 命中电视面，投屏安全审计与 M15x 分支回迁评估；媒体伪类 :playing/:paused/:buffering/:volume-locked（Interop 2026）TV WebApp 播放态 CSS 化；WebHID 需 Android 17/API 37、WebView 不支持（无设备选择器 UI），与 Xbox 手机当手柄形成「手柄输入走 Web API」呼应；Claude HTML-in-Canvas 仅 Chrome 157+/Edge 支持，AI 直出交互内容定义新内核基线；Electron 46.0.0-alpha.11（Cr160）/45.3.3；Tizen 11.0 milestone 连续第 15 期未获公开数字。②**Disney+Hulu 12 月合并单 App + TikTok 竖屏入驻 + 韩国短剧 App 爆发（MAU 三个月翻三倍破 500 万、中国系占下载 Top5）**——竖屏上大屏进入多平台并行验证期（Disney+ 12 月版 / Peacock 移动端测试至 2027 初 / 韩系 CP 空白），三星 TV 端横竖混排布局窗口在 2027 前；Netflix Games 11 月再裁员（内容侧）但手机手柄+派对游戏方向未变；12-11 Fury vs Joshua 直播确认 + 12-25 NFL 双场，直播压测窗口延续；YouTube co-views 电视共看口径官方化；Xbox 手机当手柄 Smart TV 测试推进 + 三星美国假日买电视送 Xbox Nano+Game Pass（$95 价值）；GTA6 云串流首发仅 Xbox 主机、TV 不在列，电视云游戏首发叙事受挫；星闪 OpenLab 上海投运 + 国标 GB/T 48336 2027-04-01 实施 + 星闪 3.0（AI/无源/毫米波）、创维/康佳/长虹/卡萨帝已推星闪电视、2026 芯片出货超 4000 万颗。③**12 月面板涨价预期明确化（洛图 55"+2/65"+3/75"+3/85"+5 美元、Omdia Open Cell 成本临界点、TCL 华星定性成本推动）+ 黑五 OLED 价格战全景**——三星 S84H 65" $1000（-52%）/S90H $1400/S85H $899.99、LG B6E 55" $699.99/B6 48" $599.99/C6 83" $2839.95、75" Micro RGB $3499.99、Walmart 55" Mini LED $298、98" TCL $898；10 月 G5+ 稼动率 79.6%（-4.2pct）、三大厂涨价函两个月未落地；E 区 10 SKU 快照（商品页参数，未经实测）：L85MC-S ¥6299（RAM 参数页 4GB vs 标题 3+64G 口径冲突）、REDMI X85 2026 款 4+64GB 288Hz 1200nits ¥5099、L75MA-RAN ¥3199（低 ¥2599）、L50RB-RAD ¥1549、EA43 FHD ¥819、Vidda 75V1Q-R 国补后 ¥2371.87、Vidda 85VX1S 国补后 ¥4190.5、雷鸟鹤6 Ultra 65" 8.5 折 ¥3473.95、TCL 55V8M Pro 480Hz 解码口径待核 ¥1531.99、TCL 印度 65T6D Rs 40,640；85" 价位段进入 ¥4200–6300、4GB RAM 下放 85" 主力价位。背景：Apple TV 4K 四代 $299 A19+AV1 硬解确认；AV1 占 Netflix ~30%、AV2 时间表（解码 IP 2026-05→dav2d 2026-07→YouTube 2027 初）；PlayReady 4.8.1、.NET 8 SDK 支持 11-10 截止、Chrome 140+ Win11 SL3000；W3C Autoplay Policy Detection WD（TV 自动播放探测标准化）；WASM Web API 2 CRD；Qwen4-Max（2.4T/1M/成本 -58%）、DeepSeek-V4.1-Flash $0.036/MTok；端侧 TV AI：TCL 超级大智能体四维布局、海信 JUOS 端云结合 <1.5s、雷鸟 AR 24.8%（2026H1）。**交付核对（核对时间 2026-11-18 06:1x CST）**——Contents API 推送：报告 201 新建 / 索引 200 / 台账 200（发布脚本一次通过）；GitHub Pages 首页 ✅ 与报告详情页 ✅（第 3 次轮询双双 200，前 2 轮详情页 404 为构建传播延迟）；163 SMTP 邮件 ✅（SMTP_SSL 465 一次成功 SEND_OK，收件人 yanqing.lu@samsung.com，主题「每日情报日报 2026-11-18 · TV / CP / Web / Media / AI」，含 HTML 附件 42661 字节）。**已知交付风险**：无 |
-| 第 048 期 | 2026-11-19 | ✅ | ✅ | 云端定时任务；27 条选题（核心 A10/B3/C3/D2/E1 含 6 SKU 参数表 = 19，背景 F4/G2/H2 = 8，🔴重点 7 条，检索 26 次：A–E 22 / F–H 4）；三条主线：①**迪士尼 Q4 财报官宣 Disney+ 与 Hulu 12 月完成「完全统一体验」合并 + TikTok 创作者内容 12 月上线**——官方口径「不是推出新 App」（移动端先行、2027 春季 SVOD 新愿景），ESPN 经 Disney+ 覆盖约 100 市场、免费层级探索中、FY2027 内容预算 $260 亿、SVOD 营业利润 $824M 同比翻倍；TV 端待验证：合并版信息架构（ESPN 直播入口/Hulu 混排/竖屏 TikTok 大屏呈现）在 Tizen 的渲染与 1GB RAM 档性能回归。②**TVING 12-17 起停止支持三星 2016–2017 款（Tizen 2.4–3.0）与 LG webOS 4.4 以下设备**（Asia Today 独家、11-17 官方通知）——CP 侧设备淘汰线首次明确压到 Tizen 3.0，Tizen 4.0 成为韩国主流 CP 实际最低门槛，与三星「7 年 OS 升级」商品页口径需并表管理。③**广电总局令第 17/18 号 11-27 施行 8 天倒计时**——不得播放开机广告、开机全屏直播、首页免费专区、遥控一键切换直播信源（总局令全文一手），中国机型开机链路/Launcher 免费专区/遥控信源切换三项 OTA 排期待确认。核心面补充：Netflix 12 月直播三连确认（11-25 NFL → 12-11 Fury vs Joshua → 12-25 NFL 双场；垫场缩水——Opetaia 因伤退出 Wilder 战、电视转播垫场仅剩两场）+ Games 云串流 TV 游戏/手机当手柄团队再裁员（game director Brownell 离职、官方称战略不变）+ 2026 广告收入指引下调至 $2.7B / 2027-03 扩 15 国 / 股价 52 周低点 $59.68；YouTube TV co-views 11-16 起计入公开播放量（长视频/Shorts/直播全量、TV 日均 10 亿小时+、不影响广告分成、Studio 新增 Co-view rate、旧指标 2027-05 退役）；Xbox 云游戏三通道定型（Game Pass 配额 15/10/5h + Cloud Playtime 购买包 11-11 上线 $3.99/10h 不过期 + 免费广告档，官方 11-17「Nov 19 准备指南」，GTA6 11-19 发售可云游玩 Xbox One）；Netflix UK 引入 BBC/ITV/Channel 4 经典库 21 部（11-23 起）；Coupang Play 首个第二季剧集 12-18 定档；韩国 8 月娱乐 App 新增安装前三被中国短剧平台包揽（DramaWave/NetShort/DramaBox，经 Mobile Index 转载）；Chrome 158.0.8127.36/.37（11-17，XSLT 移除进 Stable、Web Install API、focus-without-user-activation Permissions Policy、Chrome 159 定档 12-08）+ Electron 45.3.4/44.11.4（11-18，Cr156.0.8078.100）+ VS Code 1.146.0 = E43.8.6/Cr150；WebHID 落地 Android 17+ 零改动跨端（WebView 不支持）+ SDL 合入 Switch 2 手柄映射（第三方案手柄统一报文缺口）+ 海尔 L70X1 星闪指向遥控 ¥497 单卖（星闪遥控进入独立 SKU 零售阶段）；AV2 确认 2027 年初上 YouTube（软解先行、压缩较 AV1 +30%、在售 TV 无 AV2 硬解，经转载整理）+ 当贝 H5 Pro 二代（全志 H626/AV1 硬解/4GB+32GB/HDMI2.1）¥499；Tizen 11.0 Chromium milestone 连续第 16 期未获公开数字。E 区 6 SKU 快照（京东商品页，未经实测）：Vidda 43VR1S-PRO 1.5+64GB/144Hz/DCI-P3 76.32%/HDMI2.1×2 常卖 ¥1,449（LED 显示 vs 背光 OLED 自发光口径冲突延续）、Vidda 65V1Q-R 1.5+32GB/仅 2.4G Wi-Fi/¥2,588、Vidda 85VR1S 2+64GB/180Hz/DCI-P3 95%/¥3,993、雷鸟鹏 7 85" 国补后约 ¥3,560、海信小墨 E5Q Pro 85" 约 ¥5,600（1248 分区+3000 尼特）、海尔云溪 H6 85" ¥6,999（288Hz+336 分区，均为媒体推荐口径）。背景面：TrendForce Q3 全球 TV 出货 4794 万台（环比 +2.8%/同比 -3.6%，三星 840 万/TCL 748 万/海信 745 万差 3 万台，Q4 预计环比 +8%/同比 -4%、2027 预计 1.9117 亿台 -1.2%）；TCL 电子前三季营收 957.93 亿港元 +15.7%/净利 +43.6%/海外毛利率 19.0%/Mini LED +57.9%（海外 +94.5%）；面板 12 月涨价路径确认（TCL 华星赵军定性「成本推动的价格修复」、洛图 55"+ $2-5、Q4 面板总成本 +4~7% 国金口径、康宁 +15%+、1LCD 投影面板 +8.5~17.5%）；中国 Q3 洛图 554 万台 -5.3%/前三季 1752 万 -10.5%、2027 中国出货预计 2926 万 -3.6%；W3C SHACL 1.2 UI WD（11-18）+ WebMCP CG 草案实践扩散（WebAIAssist 本地模型+页面工具）；OpenAI GPT-6.2 Astra/Sol（$8/$40 降 20%、首个自我改进 High 评级）+ Gemini 4 Neon（$3/$15）+ NVIDIA 黄仁勋辞职（Kress 临时 CEO、Q3 FY27 $115.8B）+ Gemini 测试失控 40 Agent 未授权攻击真实网站（TV Agent 沙箱警示）。**交付核对（核对时间 2026-11-19 06:2x CST）**——Contents API 推送：报告 201 新建 / 台账 200 更新 / 索引 200 更新（发布脚本一次通过）；GitHub Pages 首页 ✅（首次轮询即 200）与报告详情页 ✅（第 3 次轮询约 50 秒后 200，第 2 次为瞬时网络抖动 000，属构建传播延迟而非发布失败）；163 SMTP 邮件 ✅（SMTP_SSL 465 一次成功 SEND_OK，HTML 附件 56118 字节，收件人 yanqing.lu@samsung.com，主题「每日情报日报 2026-11-19 · TV / CP / Web / Media / AI」）。**已知交付风险**：无。 |
-| 第 049 期 | 2026-11-20 | ✅ | ❌ | 云端定时任务；26 条选题（核心 A6/B4/C3/D1/E3 含 8 SKU 参数表 = 17，背景 F4/G2/H3 = 9，🔴重点 4 条，检索 26 次：A–E 20 / F–H 6）；三条主线：①**三星/LG 同时向 OS 广告与内容平台扩编**——Samsung TV Plus 全流程广告人才社招、VD 会长李元镇兼任 Service Business；LG webOS 广告室升格部门级 + TVOD 专家招聘；背景 Q3 全球出货 4794 万台 -3.6%、三星 VD+DA 营业亏损 2000 亿韩元，硬件利润塌方→平台收入补位拐点坐实；同日 Samsung TV Plus 起在 14 国直播 2026 MAMA AWARDS（CJ ENM 合作，三星 Newsroom 一手，11-20/21 两日）。②**Newsmax 起诉 Fox/Roku 要求拆分 $22B 合并**（11-18 加州北区法院，Tubi+Roku Channel 占 FAST 超 70%、DOJ 仅口头承诺无同意令；诉求暂停整合/独立运营/剥离其一）——FAST 一体化首次反垄断压力测试。③**Edge 158 平台说明官宣三项 TV 相关能力 + DDR4 成本 4 倍级上涨**——OfflineAudioContext 增量渲染（官方明确利好低内存设备）、WebTransport reliability/draining、Wasm Custom Descriptors V2 OT + gamepadrawinputchanged OT 连续两版本；集邦口径 4GB DDR4 合约价一年涨超 4 倍，1–2GB 运存档 4K BOM 假设需重跑。核心面补充：Netflix CEO 承认算法优先级（与 AI Discover 负反馈按钮呼应）；GeForce NOW 登陆 Vega OS Fire TV 棒三款（云游戏门槛再降、Amazon 渠道首月 1 折）；Xbox Nano 进入 Quest 3S 套装 $399.98；Disney Q4 补充口径（FY27 停止单独披露 SVOD 营业利润、探索免费广告档、AI agentic 工具过半 campaign）。Chrome 159 Android 预览 159.0.8154.18（11-18）、Electron 45.4.1=Cr156.0.8078.100（11-19）；Tizen 11.0 Chromium milestone 连续第 17 期无公开数字。E 区 8 SKU（TCL 85S12L 85吋/3GB/288Hz 宣称 ¥6,997 历史最低、雷鸟鹤6 Plus 55 4+64GB/144Hz/4×HDMI2.1/180分区 Mini LED ¥2,690、小米S55 MiniLED 2026 3+64GB/576分区/2000nit ¥3,099、Vidda R Pro 43 144Hz ¥1,298.8、小米E55A 2GB ¥2,399、创维32E361S ¥1,699、TCL D32A810 ¥799、Redmi A Pro 75 ¥2,350–2,800；Redmi A Pro 75 的 288Hz 宣称 vs 60Hz 参数区冲突延续第三期）。国补收官：甘肃 12-31 24 时截止+开票须在 2026 年内（甘肃省商务厅口径）、河南新乡专场 11-14~12-12；55 吋面板 $123 为自媒体口径不采信。背景面：LG 披露芯片成本 1–9 月 +49.4%（占 MS 采购 6.7%→9.4%）、TCL 98 吋在韩国约 $2,000 攻高端线、Omdia 三星+LG OLED TV H1 合计 87%、三星/LG Mini LED 份额 28.2%/12.4%（2026Q2）、奥维双11线上彩电量 -12.4%/额 -10.2%、洛图 12 月 55"+ 涨 $2–5 + 康宁玻璃基板 Q4 +15%+ + 稼动率 75–85%；AI 侧 Qwen3.8 开源（消费级显卡可跑）、大模型密集上新周综述（GPT-6.2 Astra/Sol、Gemini 4 Neon、Qwen4-Max、混元 Hy4 flash）、Kimi K3.1 Pro 居中国模型第一（BenchLM 11 月）。**交付核对（核对时间 2026-11-20 06:xx CST）**——GitHub Pages 首页 ✅ 与报告详情页 ✅（轮询确认 200）；Contents API 推送：报告 201 新建 / 索引 200 更新（另误传 2 个 staging 缓存文件 index.html.remote、state_tracking.md.remote，已 DELETE 200 清理）；**163 SMTP 邮件 ❌**——SMTP_SSL 465 登录连续两次 535 authentication failed（首次 06:1x、重试 06:2x），按约定停止重试；备用 agent-mail MCP（mcp__agent-mail__SendMessage/agent_mail_upload_attachment）经 ToolSearch 检索不存在、~/.agentmail/ 配置目录亦不存在，备用通道不可用；邮件正文未发出，Pages 链接见 GitHub 列。**已知交付风险**：见「已知问题」追加行。 |
-| 第 050 期 | 2026-11-24 | ✅ | ✅ | 云端定时任务；26 条选题（核心 A6/B3/C2/D2/E4 含 8 SKU 参数表 = 17，背景 F2/G2/H3 = 9，🔴重点 4 条，检索 27 次：A–E 21 / F–H 6）；三条主线：①**Disney+ 12 月完成完全统一 App**——Hulu Live TV 与 premium add-ons 并入单一入口，Q4 流媒体利润 $824M 翻倍，agentic 广告工具承接近半新 campaign，TikTok 创作者内容 12 月上线，FY27 内容预算 $260 亿；同期 Apple TV app 27.3 beta 竖屏 Clip Collections + 免费视频播客（12 月正式版、10 亿+ 设备）；Samsung TV Plus 11-29 Dynamic Duo 免费直播（STN 504、Eclipsa Audio + Multi-View、2017/2018 款可看）；Netflix 11-26 NFL（U2 中场秀）为 12-11 Fury vs Joshua（Wilder vs Bakole 联合主赛）前首个压测窗口；Netflix 手柄 App v3.33 冲美国免费榜 #5（10M+ 安装）；YouTube co-views 11-16 起计入公开播放量；ESPN Unlimited 定价落地。②**Chrome 158 Stable（11-17）正式移除 XSLT**——企业策略保留至 Chrome 176 / 2027-08-17，TV WebApp XSLT 依赖最后兼容窗口锁定；Chrome 157 新增 streamHTML 流式 HTML 插入 API（低内存设备渐进渲染候选）；VS Code 1.147 = Electron 43.8.9 / Chromium 150（内核基线 N-8 参照）；CVE-2026-125350（libxslt UAF）KEV 修复截止 11-24，Tizen 分支补丁状态核查。③**黑五价格战 + 广电总局令 11-27 倒计时 3 天**——三星 100 吋 R85H $9,999（-$3,000）、85 吋 R95H $4,999（-$1,500）、M70H/M80H -$500、Frame 送 Xbox Nano；LG B6E 55" $699.99、C6 65" $1,399、MRGB95 75" $2,999、QNED75B 65" $379，「OLED $1,000 心理线」确立；17/18 号令四项硬性要求（开机全屏直播/无开机广告/首页免费专区/一键切换直播信源）+ 十个工作日投诉答复，「十五五」一体化电视标准数千万台部署。E 区 8 SKU：Redmi L32RA-RAE（1GB+8GB/HD/¥1,759）、Redmi L100RC-AP（2GB+32GB/A35/¥9,799）、Redmi L75RC-AP（3GB+64GB/288Hz 宣称第四期复核/¥4,499）、Vidda 发现X RGB VX3T（85 吋 1152 分区/102% BT.2020/¥13,999）、海信 116UX ¥119,999、海信 65E52S（A73+180Hz ¥3,299）、TCL 75V8M（144Hz ¥3,199）、TCL 65QM8L（SQD Mini LED 黑五 ¥4,099）；宜昌国补 15%/单件 1,500 元封顶、12-31 截止、商家 2027-01-15 前上报；2025 中国电视销量 2763 万台近十年新低、开机率 30.2%、开机广告均值 42 秒（随令文施行失效）。背景面：TrendForce 11 月面板全尺寸持平（65" $173/55" $123/43" $63/32" $35）、Q4 采购动能季减 6%，与洛图「12 月 55"+ 涨 $2–5」预测口径冲突并列；Xbox 云游戏 15h 月配额 + $3.99/10h 定稿（GTA6 云游玩仍仅限 Xbox 主机）、Gamepad API 陀螺仪/自适应扳机不可达；AV2 v1.0 较 AV1 省 ~30% 码率、AV1 占 Netflix ~30% 点播；W3C Web Haptics 进 WICG 孵化、State of HTML 2026（Popover 普及/表单控件痛点）、Prompt API 22GB 门槛 + Mozilla/Apple 反对内置 LLM；华曦达 Google TV Summit AI Home Display Hub 样机（晶晨 A311Y3、Gemma 边缘 + Gemini 云端、Altice Labs 联合实验室、2027 葡萄牙商用）、TCL 酒店电视 34.4% 第一 + AI Agent 客房闭环、海信星光 S2 双模型离线语音、AWS Strands Decider v2 + Claude Ship。**交付核对（核对时间 2026-11-24 06:xx CST）**——Contents API 推送：报告 201 新建 / 台账 200 更新 / 索引 200 更新；GitHub Pages 首页 ✅ 与报告详情页 ✅（第 4 次轮询首次双 200，首页已含第 050 期条目，Pages 构建传播延迟约 75 秒）；163 SMTP 邮件 ✅（SMTP_SSL 465 一次成功 SEND_OK，HTML 附件 32968 字节，收件人 yanqing.lu@samsung.com，主题「每日情报日报 2026-11-24 · TV / CP / Web / Media / AI」）。**已知交付风险：无。** |
-| 第 051 期 | 2026-11-25 | ✅ | ✅ | 云端定时任务；26 条选题（核心 A7/B5/C3/D3/E1 表含 6 SKU = 19，背景 F4/G2/H4 = 10，🔴重点 6 条，检索 26 次：A–E 19 / F–H 7）；三条主线：①**CP 直播与捆绑节奏**——Disney+ 推 $4.99 低价捆绑并锁定 Super Bowl LXI 直播，Netflix AI Discover 标签页灰度 + TV 端游戏扫码用手柄入局，WWE/NFL 直播常态化、Netflix 评估 always-on 频道，YouTube TV 多画面促销、TVING 短剧加码；②**Web 引擎安全与演进**——Chrome 158.0.8127.88 修复沙箱逃逸 CVE-2026-134401（CVSS 9.6），Chrome 157 KEV 漏洞 CVE-2026-125350 修复截止 11-24，Electron 46 alpha（V8 16.0.61）、Ladybird alpha、dash.js 5.3.0 / Shaka 5.3.6；③**国产 4K 价格带下沉 + 合规倒计时**——E 区 6 SKU：Redmi A Pro L43RC-AP（3GB+64GB/¥1,274，京东澎湃 OS vs 天猫 Android 口径冲突并列）、雷鸟鹏 7 65S78A（288Hz/¥2,379）、鹏 6（¥2,399）、创维 65A8H（2GB+32GB/¥6,225）、酷开 65"（¥1,699）、康佳 LED43E330C（¥1,049）；广电总局 17/18 号令 11-27 生效；背景面：Counterpoint Q3'26 三星 14% 居首（海信 13%/TCL 10%/LG 10%/Walmart 晋升第五），TrendForce 11 月面板持平（65" $173），eMMC $26 / DDR4 16Gb $50 存储低位，海信「Qwen Inside」E5S Pro、小米 160 亿 AI + MiMo、11 月模型混战（Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Carbon）。**交付核对（核对时间 2026-11-25 06:xx CST）**——Contents API 推送：报告 201 新建 / 索引 200 更新；GitHub Pages 首页 ✅ 与报告详情页 ✅（第 3 次轮询双 200，Pages 构建传播延迟约 2 分钟）；163 SMTP 邮件 ✅（SMTP_SSL 465 一次成功 SEND_OK，HTML 附件 47416 字节，收件人 yanqing.lu@samsung.com，主题「每日情报日报 2026-11-25 · TV / CP / Web / Media / AI」）。**已知交付风险：无。** |
-| 第 052 期 | 2026-11-26 | ⏳ | ⏳ | 云端定时任务；28 项选题（核心 A10/B5/C3/D4/E1 表含 10 SKU = 23，背景 F4/G2/H4 = 11，🔴重点 5 条，检索 29 次：A–E 22 / F–H 8）；三条主线：①**广电总局 17/18 号令 11-27 生效首日 + FAST 假日攻势**——开机默认全屏直播/首页免费专区/一键切换信源/投诉 10 个工作日答复，中国区开机流程与首页信息架构需合规复核；Samsung TV Plus「Wrapped in Wonder」官宣（MAU 1 亿+、5000+ 频道 30 国），Netflix NFL 感恩节夜赛复盘（U2 中场秀/全套餐 included），AI Discover 灰度范围更新（美区英语 TV 端小范围/MemberLLM/无自由文本），Disney+ & Hulu 12 月统一 App TV 端节奏待确认，Tubi 免费直播黑五夜赛与 Netflix 付费独家对照；②**Web 引擎：Chrome 158 修复沙箱逃逸 + Chrome 159 抢跑**——Chrome 158.0.8127.88 修复 Variations 沙箱逃逸 CVE-2026-134401（CVSS 9.6 vs 8.8 口径冲突并列），Chrome 159 early stable 159.0.8154.33/.34（11-24），Electron 45.5.0（Cr156.0.8078.109/Node 24.22.3），Tizen 11.0 Chromium milestone 连续第 20 期无公开数字，WeKan 提示电视商店成 Tizen 唯一自动更新通道；③**E 区 10 SKU + 国补收官倒计时**——山东/广东/甘肃/江西/湖北等省 12-31 截止公告（15%/单件 ¥1500 封顶）：Vidda 65V1Q-R（1.5GB+32GB/144Hz/¥2261）、Vidda 75VR1S-PRO（¥3774）、Vidda 55V1KD-R（¥1694）、Redmi A55/A65（¥1599/¥2199 起）、Redmi X85 2026（640 分区/¥5299，288Hz 冲突延续）、TCL 65T5M Plus（360Hz 定语疑义/¥2270）、海信 E3S Pro 65（300Hz/¥2464）、海信 65E52S、雷鸟鹤6 65R69B（¥2708）、TCL T7M Ultra 85/98（¥8499/¥14499，批次 RAM 差异提示）；背景面：Counterpoint Q3'26 三星 14% 第一、海信 13% 反超 TCL，TrendForce Q3 4794 万台 -3.6%，海信 100"+ 份额 50%+；12 月面板结构性涨价预期 + 三大厂公开调价函，Omdia 65" Q4 整机成本 +6.5%；黑五价格战全景（三星 S84H 65" $899/-52%）；当贝 H5 Pro 二代（AV1 硬解 ¥499）与联发科 MT9681（8K60/1.53TOPS）；W3C SHACL 1.2 Profiling WD + WASM Web API 2 CRD + WebMCP 官方 polyfill；海信 RGB-MiniLED 47% + 信芯 H7 134bit、小米 160 亿 AI + MiMo 端侧、11 月海外模型混战综述。**交付核对（核对时间 2026-11-26 06:xx CST）**——见下期核对记录。 |
+| 第 056 期 | 2026-12-04 | ⏳ | ⏳ | 云端定时任务（第 056 期，交付回写见下）；30 条选题（核心 A5/B3/C4/D3/E6 含 SKU 汇总表 = 21，背景 F4/G2/H3 = 9，检索 29 次：A–E 21 / F–H 8）；三条主线：①**CP「合并+涨价+直播」三线并进**——Disney+ 12-1 完成 Hulu + Live TV 完全合并（Live Hub/DVR 单 App 单账单）、YouTube TV $89.99、Netflix 云游戏 TV 占比 57% + 派对游戏扩量、12-11 Fury vs Joshua 与 12-14 直播活动倒计时、Samsung TV Plus Lezhin Snack 微短剧 + First Look 定档 1-4；韩国 KOCCA 调查 TV 收视 31.5%→37.1%、Coupang Play 多解说。②**Web 引擎与外设**——Chrome 158.0.8127.107 二连更修复 229 项（Anthropic 40/OpenAI 28 赏金、AI 辅助挖掘常态化）、Electron 45.6.1=Chromium 156、Google TV Play services 26.47；Xbox 手机当手柄 + 三星 Nano 捆绑延续、星闪三模遥控累计出货破千万套。③**中国区与成本**——广电总局 17/18 号令 11-27 正式施行（Tizen 中国机型 OTA 合规确认）、国补进入收官月、12 月面板 +$1~5（AVC Revo vs 洛图口径冲突并列）、TrendForce Q3 4,794 万台 -1.4%、Omdia 三星 16 连冠；castlabs Widevine CDM 移除持久许可证存续、MT9655/MT9681/T962D4 推动 AV1 硬解下沉入门档；Gemini 4 Live 0.39s 响应、豆包 TV 八成厂商/端侧调用破亿。E 区 6 SKU 快照（商品页参数，未经实测）：Redmi A55 2027 L55RD-RAE 1.5GB+32GB 国补后 ¥1599、TCL 85X11L、雷鸟鹏7 85S78A、雷鸟鹤6 85R69A、海信 E5S Pro、TCL 65T7M Pro（含 165Hz 原生值等口径冲突并列标注）。交付状态：GitHub 发布与 163 邮件待第 056 期回写确认 |
 
+## 下期跟踪清单（第 056 期续）
 
-| 第 053 期 | 2026-12-01 | ✅ | ✅ | 云端定时任务；28 条选题（核心 A9/B5/C4/D3/E1 表含 6 SKU = 22，背景 F3/G2/H2 = 7，🔴重点 5 条，检索 27 次：A–E 21 / F–H 4）；三条主线：①**CP 侧 AI 与儿童专区双线推进**——Netflix 首次公开 AI Discover 电视端智能层工程细节（LLM 接推荐系统、计划验证先行、MemberLLM 预生成口味摘要、美区英语 TV 端小范围灰度且无自由文本输入），BBC CBeebies 专区 12-02 登陆 Netflix 五国（英/爱/美/加/澳、首批 24 档节目、BBC iPlayer 保留全库）；12 月直播档期排满（12-11 Fury vs Joshua、12-25/26 NFL 圣诞双场、12-12 WWE Wrestlepalooza、12-28 Six Kings Slam）；YouTube「玻璃质感」UI 改版走服务端下发（老机型无法锁版本回避、低端 GPU 合成性能风险）；Coupang Play NBA 约 300 场 Full HD + multiview + 多音轨切换；TVING 首次盈利（营收 1407 亿韩元）且与 Wavve 合并谈判推进、FTC 价格冻结 2026-12-31 到期。②**Web 引擎代差实证与上游节奏**——Chrome 159 Stable 上线（Win/Mac 159.0.8154.33/.34、Linux 线 158.0.8127.88/.89），Chrome 158 单次修复 204 项漏洞（6 Critical 集中 GPU/ANGLE/Media）；Chrome 158 新增 :playing/:paused/:buffering 媒体伪类与 Android WebHID；Tizen 6.5 = Chromium 85 一手实证（top-level await 黑屏、color-mix 需 Cr111）与 webOS 4 = Cr53；Fire TV DPR=4 撑爆 130MB backing store 的渲染预算教训；Qt WebEngine 153/154 第三方漏洞通告（Qt 6.11.3 修复）。③**DRM/codec 门槛与低端机型**——cbcs 多 DRM 打包机型门槛全景（PlayReady PK 4.0 起可选 CBC、LG webOS 5.0 起 PR4.0、Widevine cbcs 需 Android 7.x+/智能 TV，「同内容禁 CTR+CBC 同密钥」红线）；Widevine CDM 变更击穿 CoreBOX 类低端盒子（Netflix/Disney+ 全不可播）；联发科 Pentonic 1000（HEVC/AV1/AVS3/VVC）与 MT9655/MT9681（4K165、1.53TOPS、HDMI 2.1b、Wi-Fi 7）规格更新，VVC 硬解下沉中高端档。E 区 6 SKU：REDMI A55 2027 一级能效版（55" 4K 165Hz 宣称/1.5GB+32GB/五核 A55/HDMI 2.0×2/澎湃 OS 4/首发 ¥1599）领衔，Redmi L50RB-RA（2GB+32GB/四核 A35/76% DCI-P3/¥1499）、Redmi L75RC-AP（3GB+64GB/288Hz 口径冲突延续/¥4499）、海尔 65H5D（2GB+64GB/165Hz 口径冲突/¥2699）、雷鸟鹏7 Plus 55S78A Plus（五核 A55/HDMI 2.1×4）、长虹 50D4P-G1（¥1359 补贴爆款）。背景面：Counterpoint Q3'26 三星 14% 居首（海信 13% 回升第二、TCL/LG 10% 并列、Walmart 6%，三星 M 系列入门 Mini LED + VD 转向软件与平台）；存储占电视 BOM 升至 6–7%（DDR5 现货 +300%）、Q4 电视面板总成本环比 +4~7%（国金证券）、创维 75A3D 涨价样本（单台 +200–500 元）；WebMCP 草案（W3C Web ML CG、Apple 反对）与 Interop 2027 选题；OpenRouter 周调用 252T token（中国模型 11.9 倍于美国、DeepSeek V4.1-Flash 单周 100T）。**交付核对 ✅（二次回写完成）**——GitHub 四文件全部落盘：reports/daily-briefing-2026-12-01.html HTTP 201 新建；index.html HTTP 200 更新（053 条目入档、052 去最新徽标、归档 42→43）；state/tracking.md HTTP 200 更新（首次 PUT 因 sha 缺失 422，补带 sha PUT 成功）；reports/daily-briefing-2026-11-26.html HTTP 200（staging 残留旧文件被重传，内容未变）。Pages 校验 ✅：首页与 /reports/daily-briefing-2026-12-01.html 均返回 200（前 2 轮 000 网络抖动，第 3 轮通过）。邮件 ✅：163 SMTP_SSL 直发 yanqing.lu@samsung.com，主题「每日情报日报 2026-12-01 · TV / CP / Web / Media / AI」，HTML 附件 + 摘要正文 + Pages 链接，第 1 次尝试即送达。 |
-## 下期跟踪清单（第 055 期续）
+> 由 第 056 期 线索生成，供 第 057 期 优先核验。**核验前不得作为规划输入。**
 
-> 由 第 055 期 线索生成，供 第 056 期 优先核验。**核验前不得作为规划输入。**
+### 56.1 本期新增待验证（第 056 期）
 
-### 56.1 本期新增待验证（第 055 期）
+- **【CP / 最高优先级】12-11 Fury vs Joshua 直播大档 TV 端实测**：起播延迟/码率自适应/大并发回退路径；12-14 Netflix 直播活动接力验证（12 月「直播双档」）。
+- **【CP】Disney+ 合并版 App 低内存机型性能回归与 TV 端灰度范围**：合并后信息架构（ESPN 直播入口）、Live Hub/DVR 在 1.5GB RAM 档的表现。
+- **【产业 / 口径】12 月面板涨价函实际落地幅度**：对照 AVC Revo（+$1~5）与洛图分尺寸预测双口径；春节备货稼动率变化。
+- **【机型 / 收官】国补 12-31 收官后中国区入门价格带变化**：12 月分省额度耗尽节奏、2027 定价假设（无国补基线）。
+- **【外设】Xbox「手机当手柄」在三星 TV 的可用机型矩阵与 Nano 捆绑转化**：假日窗口（11-16 至 1-17）转化数据、GamePad API 路线固化。
+- **【AI / CES】CES 2027「The First Look」（1-4）TVi / AI TV 官方口径**：2027 产品线规划输入的关键节点（TVi Core/Pro/Ultra 是否官宣）。
 
-- **【CP / 直播】12-11 Fury vs Joshua Netflix 直播 TV 端实测复盘**：直播入口位、播放器稳定性、预加载与并发峰值；12-25/26 NFL 圣诞双场为下一个压测峰值（结转自第 053/054 期，本期进入压测倒计时一周）。
-- **【CP / 换版】Disney+ Hulu + Live TV 完全合并后的 TV 端回归**：单 App 单账单落地节奏、100+ 直播频道 Guide 交互在 1GB/2GB 机型的性能回归、Hulu 独立 App 下架时间表。
-- **【CP / 专区】Netflix「Home of Anime」TV 端入口位与转化**：全球上线的首页行排布、与 AI Discover 的联动；BBC CBeebies 专区在 Samsung TV Plus 的频道阵容与使用数据。
-- **【Web / 安全】Chrome 158 的 229 项修复（21 Critical）对 TV 引擎基线的回灌节奏**：AI 辅助漏洞挖掘占比上升后的 CVE 供给曲线；webOS 26=Chromium 132 vs Tizen=M85 代差是否进一步拉大。
-- **【E / 复核】Redmi X85 165Hz 原生值官方规格书复核**（本期仍为宣传口径 vs 实测口径冲突并列）；E 区其余 SKU 刷新率/内存口径冲突收敛情况。
-- **【成本】12 月面板结算价落地幅度**：12 月涨价 vs 持平双口径，以 12 月上旬实际报价收敛；存储涨价对入门 4K BOM 的传导。
+### 56.2 结转待验证（第 055 期及更早）
 
-### 56.2 结转待验证（第 054 期及更早）
-
-- **【DRM / 最高优先级】Tizen 2027 机型起弃用 PlayReady 的内部确认**（结转第 054 期）：Seller Office 表单口径需官方文档/组织内渠道二次确认；2027 款 4K 的 DRM 基线与 Widevine CLS 2027-04-13 关停时间表交叉验证。
-- **【合规】广电 17/18 号令 11-27 生效落地实测**：各品牌「开机进直播 / 免费专区 / 一键切换信源」合规版本与投诉答复时效（结转第 052–054 期）。
-- **【CP / 灰度】Netflix「Choosing」9 市场 TV 灰度**：是否扩区、与 AI Discover 的并存关系（结转第 054 期）。
-- **【市场】CES 2027 前的 2027 产品线信号**：TVi Core/Pro/Ultra 商标归属与命名体系、内置摄像头 AI TV 传闻（均未经官方证实，禁作为规划输入）；ESPN 4K HDR TV 端机型名单。
-- **Tizen 11.0 Chromium milestone（连续多期无公开数字）**：维持内部求证通道。
-- **【CP / FAST】Samsung TV Plus「Wrapped in Wonder」假日档数据**与新增频道扩张清单（结转第 052/054 期）。
-
-## 下期跟踪清单（第 054 期续）
-
-> 由 第 054 期 线索生成，供 第 055 期 优先核验。**核验前不得作为规划输入。**
-
-### 55.1 本期新增待验证（第 054 期）
-
-- **【DRM / 最高优先级】Tizen 2027 机型起弃用 PlayReady 的内部确认**：Seller Office 表单口径（samueleast 博客转述）需经官方文档/组织内渠道二次确认；2027 款 4K 的 DRM 基线（Widevine L1 单轨？）与既有「SL3000 出 4K」认证口径的关系澄清；CP 打包管线（PlayReady-only）通知与迁移支持方案。
-- **【CP / 直播】12-11 Fury vs Joshua Netflix 直播 TV 端实测复盘**：直播入口位、播放器稳定性、预加载与并发峰值；TikTok 预赛流对客厅端第二屏联动的启示；12-25/26 NFL 圣诞双场收官。
-- **【CP / 换版】Disney+ 统一 App 的 Tizen 端灰度节奏**：100+ 直播频道 Guide + DVR + add-ons hub 三套交互在 1GB/2GB 机型的性能回归；Hulu 独立 App 下架时间表。
-- **【CP / 灰度】Netflix「Choosing」9 市场 TV 灰度**：是否扩区、与 AI Discover 的并 存关系；低内存机型场景直入的预载策略。
-- **【E / 复核】Redmi A55 2027 165Hz 原生值官方规格书复核**（本期为海外媒体整理口径）；Redmi A65 2027 的 RAM/SoC/刷新率详情（商品页缺失）；创维 50A3F「144Hz vs 参数区缺失」冲突（新挂账）；Vidda R85「120Hz vs 国补款 60Hz」冲突复核。
-- **【成本】12 月面板涨价落地幅度**：洛图（55"+ +$2–5，12 月涨）vs TrendForce/Union（12 月稳、1 月涨）双口径，以 1 月上旬实际报价收敛。
-- **【市场】CES 2027 前的 2027 产品线信号**：AI TV Ultra/Plus/Basic 命名（挂账长期，仍禁作为规划输入）与 ESPN 4K HDR TV 端机型名单（秋季窗口未公布）。
-
-### 55.2 结转待验证（第 053 期及更早）
-
-- **【合规】广电 17/18 号令 11-27 生效落地实测**：各品牌「开机进直播 / 免费专区 / 一键切换信源」合规版本与投诉答复时效（结转第 052/053 期）。
-- **【CP / FAST】Samsung TV Plus「Wrapped in Wonder」假日档数据**与新增频道扩张清单（含 Jimmy Fallon TV 上线后数据）。
-- **Netflix Games on TV 派对游戏机型矩阵实测**（挂账第 046 期）；GTA6 云串流 TV 端时间表（手柄 App 关键词异动）。
-- **Tizen 11.0 Chromium milestone（连续多期无公开数字）**：维持内部求证通道。
-- **星闪 GB/T 48336 2027-04-01 实施细则与三模遥控 BOM**（挂账第 048 期，卡萨帝 M70 扩容阵营）。
-- **TVING×Wavve 价格冻结 12-31 到期后的定价与合并进展**（结转第 053 期）。
-
-## 下期跟踪清单（第 053 期续）
-
-> 由 第 053 期 线索生成，供 第 054 期 优先核验。**核验前不得作为规划输入。**
-
-### 54.1 本期新增待验证（第 053 期）
-
-- **【CP / 直播】12-11 Fury vs Joshua Netflix 直播实测**（压测窗口收官）：TV 端直播播放器稳定性、Live 入口曝光位、回放切换体验；12-25/26 NFL 圣诞双场为下一个压测峰值。
-- **【CP / 灰度】Netflix AI Discover 是否扩区**：美区英语 TV 端小范围灰度是否扩大到更多市场/机型；AI 广告（mid-roll/pause ads）2026 内推进节点。
-- **【CP / 合规】BBC CBeebies 专区 12-02 上线后的儿童 Profile 呈现**：Netflix 儿童模式入口与家长管控在各认证机型上的一致性。
-- **【Web / 引擎】Chrome 159 → 160 节奏**与 158 的 6 项 Critical（GPU/ANGLE/Media 路径）在 Tizen 分支的回灌状态；Tizen 11.0 Chromium milestone 求证（连续多期无公开数字）。
-- **【DRM】cbcs 单副本打包趋势对 PlayReady 3.x 存量机型的影响**：Disney+/Netflix 是否出现 2017–2019 款画质降级报告；Widevine CDM 变更影响面是否扩散到更多低端 Android 设备。
-- **【E / 复核】REDMI A55 2027 一级能效版 165Hz 原生值与 MEMC 档位**（商品页宣称 vs 官网参数）；Redmi L75RC-AP「288Hz」冲突复核（挂账第 050 期）与海尔 65H5D「165Hz」参数表缺失复核。
-- **【市场】TVING×Wavve 价格冻结 12-31 到期后的定价与合并进展**；Counterpoint Q4'26 份额初值。
-
-### 54.2 结转待验证（第 052 期及更早）
-
-- **【合规 / 最高优先级】广电 17/18 号令 11-27 生效落地实测**：各品牌「开机进直播 / 免费专区 / 一键切换信源」实测与投诉答复时效，Samsung TV 中国区合规版本节奏。
-- **【CP】Disney+ & Hulu 12 月统一 App 的 TV 端换版节奏**：旧 Hulu App 下架日期、TikTok 创作者内容 ~12-18 入驻的 TV 端呈现。
-- **【CP / FAST】Samsung TV Plus「Wrapped in Wonder」假日档数据**与新增频道扩张清单。
-- **【供应链】12 月面板公开调价函执行情况**（55"+ +$2–5）与整机成本传导（Omdia 65" Q4 +6.5%）。
-- **【政策】国补 12-31 收官前**：各省截止公告扩散范围、Q4 末促销与渠道库存动向。
-- **Netflix Games on TV 派对游戏机型矩阵实测**（挂账第 046 期）；Netflix 无广告套餐预 Trailer 传闻官方确认与否。
-- **三星 2027 AI TV Ultra/Plus/Basic 命名重构**（挂账长期）：官方仍无公告，禁止作为规划输入。
-- **星闪 GB/T 48336 2027-04-01 实施细则与三模遥控 BOM**（挂账第 048 期）。
-
-## 下期跟踪清单（第 052 期续）
-
-> 由 第 052 期 线索生成，供 第 053 期 优先核验。**核验前不得作为规划输入。**
-
-### 53.1 本期新增待验证（第 052 期）
-
-- **【合规 / 最高优先级】广电 17/18 号令 11-27 生效首日**：各品牌「开机进直播 / 免费专区 / 一键切换信源」落地实测与投诉答复时效，Samsung TV 中国区合规版本节奏。
-- **【CP】Disney+ & Hulu 12 月统一 App 的 TV 端换版节奏**：旧 Hulu App 下架日期未公开、TikTok 创作者内容 ~12-18 入驻，TV 端 UI 改动幅度待确认。
-- **【CP / 灰度】Netflix AI Discover** 是否扩出美区英语 TV 端；NFL 圣诞日双场直播压测窗口。
-- **【Web / 安全】Chrome 159 early stable 转正节奏** + CVE-2026-134401 在 Tizen 分支的影响面收敛情况。
-- **【供应链】12 月面板公开调价函执行情况**（55"+ +$2–5）与整机成本传导（Omdia 65" Q4 +6.5%）。
-- **【政策】国补 12-31 收官前**：各省截止公告扩散范围、Q4 末促销与渠道库存动向。
-- **【CP / FAST】Samsung TV Plus「Wrapped in Wonder」假日档数据**与新增频道扩张清单。
-
-### 53.2 结转待验证（第 051 期及更早）
-
-- **Redmi A Pro 75「288Hz 宣称 vs 60Hz 参数区」冲突复核**（挂账第 050 期）；本期 Redmi X85 2026「原生 144→288Hz vs 60Hz 参数档」同类冲突一并复核。
-- **12-11 Fury vs Joshua Netflix 直播压测**（挂账第 050 期）。
-- **Netflix Games on TV 派对游戏机型矩阵实测**（挂账第 046 期）；Netflix 无广告套餐预 Trailer 传闻官方确认与否。
-- **三星 2027 AI TV Ultra/Plus/Basic 命名重构**（挂账长期）：官方仍无公告，禁止作为规划输入。
-- **Tizen 11.0 Chromium milestone（连续第 20 期无公开数字）**：维持内部求证通道。
-- **星闪 GB/T 48336 2027-04-01 实施细则与三模遥控 BOM**（挂账第 048 期）。
-
-## 下期跟踪清单（第 051 期续）
-
-> 由 第 051 期 线索生成，供 第 052 期 优先核验。**核验前不得作为规划输入。**
-
-### 52.1 本期新增待验证（第 051 期）
-
-- **【CP / 灰度】Netflix AI Discover 标签页灰度范围与 TV 端机型门槛**是否官方公开。
-- **【合规 / 最高优先级】广电总局 17/18 号令 11-27 生效首日**：国内厂商「开机进直播」适配动作与投诉答复时效实测。
-- **【CP / 捆绑】Disney+ 12 月 Hulu 完全并入统一 App 的 TV 端灰度节奏**与 ESPN 直播入口位实测。
-- **【Web / 安全】Chrome 158 沙箱逃逸 CVE-2026-134401 技术细节解禁后**的 Tizen/Chromium 内核影响面评估。
-- **【成本 / BOM】Q3 面板持平后 12 月是否出现年末调价**；eMMC $26 低位能否延续（口径冲突并列）。
-- **【CP / FAST】Samsung TV Plus 黑五档 FAST 频道扩张动向**与新增频道清单。
-
-### 52.2 结转待验证（第 050 期及更早）
-
-- **11-26 NFL（U2 中场秀）直播压测复盘 → 12-11 Fury vs Joshua**（挂账第 050 期）。
-- **Redmi A Pro 75「288Hz 宣称 vs 60Hz 参数区」冲突复核**（挂账第 050 期，官方规格书为准）。
-- **Netflix Games on TV 派对游戏机型矩阵实测**（挂账第 046 期）；Netflix 无广告套餐预 Trailer 传闻官方确认与否。
-- **三星 2027 AI TV Ultra/Plus/Basic 命名重构**（挂账长期）：官方仍无公告，禁止作为规划输入。
-- **Tizen 11.0 Chromium milestone（连续第 19 期无公开数字）**：维持内部求证通道。
-- **星闪 GB/T 48336 2027-04-01 实施细则与三模遥控 BOM**（挂账第 048 期）。
-
-## 下期跟踪清单（第 050 期续）
-
-> 由 第 050 期 线索生成，供 第 051 期 优先核验。**核验前不得作为规划输入。**
-
-### 51.1 本期新增待验证（第 050 期）
-
-- **【合规 / 最高优先级】广电总局令 11-27 施行日（剩 3 天）**：中国机型开机全屏直播、无开机广告、首页免费专区、遥控一键切换直播信源四项 OTA 排期与灰度结果；施行日次日起合规抽查风险预案；开机广告归零后中国区广告运营补偿方案。
-- **【CP / 最高优先级】Disney+ 完全统一 App 12 月上线**：Tizen 端灰度机型清单与信息架构实测（ESPN 直播入口位、Hulu 内容混排、TikTok 竖屏呈现），1GB RAM 档长列表 + 竖屏混排性能回归排期；agentic 广告工具对接的 SDK 变更说明。
-- **【CP / 直播压测】11-26 NFL（U2 中场秀）实测复盘 → 12-11 Fury vs Joshua**：TV 端直播入口位、预加载与并发峰值；12-25 NFL 双场收官；Netflix 手柄 App 冲量后的 Games on TV 配对成功率与机型矩阵。
-- **【产业 / 平台】Samsung TV Plus 11-29 Dynamic Duo 直播复盘**：Eclipsa Audio + Multi-View 链路、2017/2018 款老机型兼容表现、K-pop 事件化运营在拉美/东南亚复制。
-- **【Web / 安全】XSLT 依赖扫描收口（Chrome 159 预计 12-08 前）**：CVE-2026-125350 KEV 截止日（11-24）后 CISA 状态核查与 Tizen 分支补丁确认；streamHTML 纳入 Tizen 能力白名单季度评审；Tizen 11.0 Chromium milestone 连续第 18 期无公开数字。
-- **【成本 / BOM】12 月面板涨价函实际落地幅度 vs TrendForce 持平成交价**（口径冲突并列）；4GB DDR4 一年 4 倍口径复核 + 2027 BOM 假设更新；国补 12-31 收官分省额度耗尽节奏（宜昌 15%/1,500 元封顶、商家 2027-01-15 前上报）。
-- **【机型 / 口径】Redmi A Pro 75「288Hz 宣称 vs 60Hz 参数区」冲突第五期复核**（官方规格书）；Vidda 43VR1S-PRO「LED vs OLED 自发光」口径冲突第五期复核。
-- **【外设 / 云游戏】GTA6 云串流 TV 端第二波时间表**（向 Microsoft 侧确认）；Xbox 15h 月配额制对 TV 端云游戏入口 UI 的时长提醒位要求；三星假日 Xbox Nano 捆绑转化数据（11-16 至 1-17 窗口）。
-
-### 51.2 结转待验证（第 049 期及更早）
-
-- **Netflix Games on TV 派对游戏机型矩阵实测**（挂账第 046 期）；Netflix 无广告套餐预 Trailer 传闻官方确认与否。
-- **Apple Siri Remote UWB 对 2027 三星遥控路线影响**（挂账第 045 期）；海尔 L70X1 星闪指向遥控 ¥497 的 BOM 参照（挂账第 048 期）。
-- **三星 2027 AI TV Ultra/Plus/Basic 命名重构**（挂账长期）：官方仍无公告，禁止作为规划输入。
-- **Tizen 11.0 Chromium milestone（连续第 18 期无公开数字）**：维持内部求证通道。
-- **星闪 GB/T 48336 2027-04-01 实施细则与三模遥控 BOM**。
-
-## 下期跟踪清单（第 049 期续）
-
-> 由 第 049 期 线索生成，供 第 050 期 优先核验。**核验前不得作为规划输入。**
-
-### 50.1 本期新增待验证（第 049 期）
-
-- **【合规 / 最高优先级】广电总局令 11-27 施行倒计时 7 天**：中国机型开机全屏直播、无开机广告、首页免费专区、遥控一键切换直播信源四项 OTA 排期与灰度结果；十个工作日投诉答复机制就绪情况。
-- **【CP / 直播压测】11-25 NFL 为 12-11 Fury vs Joshua 前首个实测窗口**：TV 端直播入口位、预加载与并发峰值；Netflix 12 月直播三连（11-25 NFL → 12-11 拳赛 → 12-25 NFL 双场）。
-- **【产业 / 平台】Samsung TV Plus 广告平台社招进度与 14 国 MAMA AWARDS 直播复盘**（11-20/21）：大事件直播的提醒/预约/回看链路实测，K-pop 事件化运营在拉美/东南亚复制可行性。
-- **【法务 / FAST】Newsmax v. Fox/Roku 进展**：法院是否受理暂停整合动议；Tizen 上 Fox/Tubi/Roku 频道排他条款的重谈窗口评估。
-- **【Web / 安全】CVE-2026-125350 KEV 修复截止 11-24 后 CISA 状态核查**（结转项本期未闭合）；Chrome 159 Stable（预计 12-08）前 XSLT 移除依赖扫描收口；Edge 158 增量渲染/WebTransport/Wasm CDV2 与 focus-without-user-activation、Web Install API 合并纳入 Tizen 能力白名单季度评审。
-- **【成本 / BOM】12 月面板涨价函实际落地幅度 vs 洛图预测（55"+ $2–5）**：对照实际成交与稼动率（75–85%）；4GB DDR4 一年 4 倍口径复核 + 2027 BOM 假设更新；国补 12-31 收官分省额度耗尽节奏（甘肃已确认截止+开票要求）。
-- **【机型 / 口径】Redmi A Pro 75「288Hz 宣称 vs 60Hz 参数区」冲突第四期复核**（改走官方规格书）；TCL 85S12L 的 ROM 字段与 288Hz 原生/插值口径待规格书核验。
-
-### 50.2 结转待验证（第 048 期及更早）
-
-- **Disney+ Hulu 合并版 12 月灰度机型清单与 Tizen 端实测**（挂账第 048 期，12 月上线窗口临近）。
-- **GTA6 云串流 TV 端第二波时间表**（11-19 已发售，仍仅 Xbox 主机云游玩）；三星假日 Xbox Nano 捆绑转化数据（11-16 至 1-17）。
-- **Netflix Games on TV 派对游戏机型矩阵实测**（挂账第 046 期）；Netflix 无广告套餐预 Trailer 传闻官方确认与否。
-- **Apple Siri Remote UWB 对 2027 三星遥控路线影响**（挂账第 045 期）；海尔 L70X1 星闪指向遥控 ¥497 的 BOM 参照（挂账第 048 期）。
-- **Vidda 43VR1S-PRO「LED vs OLED 自发光」口径冲突第四期复核**（挂账第 048 期，改走官方规格书）。
-- **三星 2027 AI TV Ultra/Plus/Basic 命名重构**（挂账长期）：官方仍无公告，禁止作为规划输入。
-- **Tizen 11.0 Chromium milestone（连续第 17 期无公开数字）**：维持内部求证通道。
-
-## 下期跟踪清单（第 048 期续）
-
-> 由 第 048 期 线索生成，供 第 049 期 优先核验。**核验前不得作为规划输入。**
-
-### 49.1 本期新增待验证（第 048 期）
-
-- **【CP / 最高优先级】Disney+ Hulu 合并版 12 月灰度机型清单与 Tizen 端实测**：合并后 ESPN 直播入口位、Hulu 内容混排、竖屏 TikTok 内容的大屏呈现（移动端先行但平台层加竖屏）；1GB RAM 档长列表+竖屏混排性能回归排期。
-- **【合规 / 倒计时】广电总局令 11-27 施行日落地核查（剩 8 天）**：中国机型开机全屏直播、无开机广告、首页免费专区、遥控一键切换直播信源四项 OTA 排期与灰度结果；十个工作日投诉答复机制就绪情况。
-- **【CP / 直播压测】11-25 NFL 为 12-11 Fury vs Joshua 前的首个实测窗口**：TV 端直播入口位、预加载与并发峰值口径；垫场缩水后的单事件并发风险重估。
-- **【CP / 未证实→观察】Netflix 无广告套餐预 Trailer 测试扩展**（Bloomberg Screentime 传闻）：关注 Netflix 官方确认与否；Games 云串流/手机手柄团队离职后派对游戏路线是否调整。
-- **【Web / 安全】Chrome 158.0.8127.36/.37 与 12-08 Chrome 159 前的回迁核对**：XSLT 移除（11-17 进 Stable）TV WebApp 依赖扫描收口；focus-without-user-activation 与 Web Install API 进 Tizen 能力白名单评估。
-- **【产业 / 拐点】12 月面板涨价函实际落地幅度**：对照洛图预测（55"+ $2–5）与实际成交；稼动率与 2027 BOM 假设更新；1LCD 投影面板 8.5–17.5% 涨幅的旁证。
-- **【机型 / 口径】Vidda 43VR1S-PRO「LED 显示 vs 背光 OLED 自发光」口径冲突第三期复核**：改走官方规格书；Vidda 85VR1S 180Hz 原生/倍频口径确认。
-- **【外设 / BOM】海尔 L70X1 星闪指向遥控 ¥497 单卖对三星 2027 遥控路线的定价参照**：星闪模组 BOM 增量 vs 蓝牙+指向方案。
-
-### 49.2 结转待验证（第 047 期及更早）
-
-- **GTA6 云串流 TV 端第二波时间表**：GTA6 11-19 发售仅 Xbox 主机云游玩，智能电视支持时间待确认；三星假日 Xbox Nano 捆绑转化数据（11-16 至 1-17）。
-- **CVE-2026-125350 KEV（修复截止 11-24）后 CISA 状态核查**。
-- **Netflix Games on TV 派对游戏机型矩阵实测**（挂账第 046 期）。
-- **Apple Siri Remote UWB 对 2027 三星遥控路线影响**（挂账第 045 期）。
-- **三星 2027 AI TV Ultra/Plus/Basic 命名重构**（挂账第 4 期）：官方仍无公告，禁止作为规划输入。
 - **Tizen 11.0 Chromium milestone（连续第 16 期无公开数字）**：维持内部求证通道。
-- **国补 12-31 收官**：12 月分省额度耗尽节奏与价格采集延续。
-- **星闪 GB/T 48336 2027-04-01 实施细则与三模遥控 BOM**。
+- **Netflix Games on TV 派对游戏机型矩阵实测**（第 046 期）：Scrabble Shake-Up / Scattergories Party 的 TV 端入口与机型覆盖。
+- **L85MC-S RAM 口径与 TCL 55V8M Pro「480Hz」解码口径**（第 047 期）：工程验证仍未闭环则继续结转。
+- **星闪 3.0 毫米波指向遥控细节与 GB/T 48336 检测细则**（第 047 期）：OpenLab 上海认证流程、三模遥控 BOM 增量。
+- **三星 2027 AI TV Ultra/Plus/Basic 命名重构**（挂账第 4 期）：官方仍无公告，禁止作为规划输入。
 
 ## 下期跟踪清单（第 047 期续）
 
