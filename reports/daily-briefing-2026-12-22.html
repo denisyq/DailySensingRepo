@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Sensing 情报日报 · 2026-12-22 · 第 075 期</title>
+<style>
+:root{
+  --bg:#0d1117; --bg2:#161b22; --card:#161b22; --card2:#1c2230;
+  --border:#30363d; --border2:#21262d; --fg:#e6edf3; --fg2:#c9d1d9;
+  --muted:#8b949e; --dim:#6e7681; --accent:#58a6ff; --accent2:#79c0ff;
+  --red:#f85149; --redbg:#3d1418; --yellow:#d29922; --yellowbg:#3b2d10;
+  --gray:#8b949e; --graybg:#21262d; --green:#3fb950; --teal:#39c5cf;
+  --purple:#bc8cff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;line-height:1.65;font-size:15px;padding:0 0 60px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{background:linear-gradient(135deg,#111823 0%,#0d1117 60%,#131c2b 100%);border-bottom:1px solid var(--border);padding:38px 0 28px;margin-bottom:0}
+.h-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
+.h-title h1{font-size:29px;letter-spacing:.5px;font-weight:750;line-height:1.25}
+.h-title h1 .dot{color:var(--accent)}
+.h-sub{color:var(--muted);font-size:13.5px;margin-top:8px}
+.issue-badge{display:inline-block;background:linear-gradient(135deg,#1f6feb,#388bfd);color:#fff;font-weight:700;font-size:14px;padding:6px 14px;border-radius:20px;letter-spacing:.5px;box-shadow:0 2px 12px rgba(56,139,253,.3)}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.stat{background:rgba(22,27,34,.85);border:1px solid var(--border);border-radius:10px;padding:12px 18px;min-width:180px}
+.stat .lbl{font-size:12px;color:var(--muted);letter-spacing:.5px}
+.stat .num{font-size:25px;font-weight:750;margin-top:2px}
+.stat.core .num{color:var(--accent2)} .stat.bg .num{color:var(--purple)}
+.stat .sub{font-size:11.5px;color:var(--dim);margin-top:1px}
+nav{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:26px 0 8px;position:sticky;top:8px;z-index:20;box-shadow:0 6px 22px rgba(0,0,0,.35)}
+.nav-l1{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.nav-l1 a{color:var(--fg2);text-decoration:none;font-weight:650;font-size:14px;padding:3px 8px;border-radius:6px}
+.nav-l1 a:hover{background:var(--card2);color:var(--accent2)}
+.nav-l1 .g1{color:var(--accent2)} .nav-l1 .g2{color:var(--purple)}
+.nav-sep{width:100%;height:1px;background:var(--border2);margin:12px 0 8px}
+.nav-l2{display:flex;flex-wrap:wrap;gap:7px 14px}
+.nav-l2 a{color:var(--muted);text-decoration:none;font-size:12.5px}
+.nav-l2 a:hover{color:var(--accent)}
+.nav-l2 .sep{color:var(--dim)}
+.zone{margin-top:34px}
+.zone-head{display:flex;align-items:center;gap:12px;border-left:4px solid var(--accent);padding:6px 0 6px 14px;margin-bottom:6px}
+.zone-head.bgzone{border-left-color:var(--purple)}
+.zone-head h2{font-size:22px;font-weight:750}
+.zone-head .zh-sub{color:var(--muted);font-size:13px}
+.zone-note{color:var(--dim);font-size:12.5px;margin:4px 0 18px 18px}
+.block{margin:26px 0 0;scroll-margin-top:120px}
+.block-head{display:flex;align-items:baseline;gap:10px;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.block-head .code{color:var(--accent);font-weight:800;font-size:17px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.block-head h3{font-size:18px;font-weight:700}
+.block-head .cnt{margin-left:auto;color:var(--dim);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.grid.single{grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:17px 18px 15px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:#4b5563;transform:translateY(-1px)}
+.card.hot{border-left:3px solid var(--red);background:linear-gradient(180deg,rgba(248,81,73,.06),var(--card) 30%)}
+.card.mid{border-left:3px solid var(--yellow)}
+.card.low{border-left:3px solid var(--gray)}
+.c-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:9px}
+.imp{font-size:12.5px;font-weight:700;white-space:nowrap}
+.imp.r{color:var(--red)} .imp.y{color:var(--yellow)} .imp.g{color:var(--gray)}
+.status{font-size:11px;font-weight:650;padding:2px 9px;border-radius:20px;border:1px solid;white-space:nowrap}
+.st-live{color:var(--green);border-color:#2ea04355;background:#1a2e1d}
+.st-test{color:var(--yellow);border-color:#d2992255;background:var(--yellowbg)}
+.st-rumor{color:var(--red);border-color:#f8514955;background:var(--redbg)}
+.st-bg{color:var(--muted);border-color:var(--border);background:var(--graybg)}
+.c-title{font-size:16px;font-weight:700;color:var(--fg);line-height:1.45;margin-bottom:7px}
+.meta{font-size:11.8px;color:var(--muted);margin-bottom:9px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.meta .src{color:var(--accent2)} .meta .date{color:var(--dim)}
+.sum{font-size:13.7px;color:var(--fg2);margin-bottom:11px}
+.kv{background:var(--bg2);border:1px solid var(--border2);border-radius:7px;padding:8px 11px;margin:8px 0;font-size:12.4px;line-height:1.7}
+.kv b{color:var(--fg2);font-weight:650}
+.kv .k{color:var(--teal);font-weight:650}
+.impact{background:rgba(88,166,255,.07);border-left:2px solid var(--accent);padding:8px 11px;border-radius:0 6px 6px 0;font-size:12.8px;color:var(--fg2);margin-top:10px}
+.impact .tag{display:inline-block;background:#1f3a5f;color:var(--accent2);font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:4px;margin-right:6px;vertical-align:1px}
+.foot-link{margin-top:11px;display:flex;gap:14px;flex-wrap:wrap}
+.foot-link a{color:var(--accent);font-size:12.3px;text-decoration:none;border-bottom:1px dotted var(--accent)}
+.foot-link a:hover{color:var(--accent2)}
+.flag{font-size:11px;color:var(--dim);font-style:italic}
+.empty{background:var(--bg2);border:1px dashed var(--border);border-radius:9px;padding:11px 15px;color:var(--muted);font-size:13px;display:flex;gap:10px;align-items:center}
+.empty .e-ico{color:var(--dim)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:10px;background:var(--bg2)}
+table{width:100%;border-collapse:collapse;font-size:12px;min-width:900px}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--border2);vertical-align:top}
+th{background:#1b2230;color:var(--accent2);font-weight:650;font-size:11.5px;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:rgba(88,166,255,.04)}
+td.sku{font-weight:650;color:var(--fg);white-space:nowrap}
+.conflict{color:var(--red);font-weight:650}
+.note-sm{color:var(--dim);font-size:11px}
+.tbl-cap{font-size:12px;color:var(--muted);margin:9px 2px 0}
+.list-compact{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:6px 6px}
+.ci{padding:12px 12px;border-bottom:1px solid var(--border2)}
+.ci:last-child{border-bottom:none}
+.ci .c-top{margin-bottom:6px}
+.ci .c-title{font-size:14.5px;margin-bottom:5px}
+.ci .sum{font-size:12.8px;margin-bottom:8px}
+.ci .impact{font-size:12px;margin-top:7px}
+footer{margin-top:48px;border-top:1px solid var(--border);padding-top:22px;color:var(--muted);font-size:12.3px;line-height:1.8}
+footer .f-row{margin-bottom:6px}
+footer b{color:var(--fg2)}
+.disclaimer{background:var(--bg2);border:1px solid var(--border2);border-radius:8px;padding:12px 14px;margin-top:14px;font-size:11.6px;color:var(--dim)}
+@media(max-width:760px){
+  .grid{grid-template-columns:1fr}
+  .h-title h1{font-size:23px}
+  .stat{min-width:140px;flex:1}
+  nav{position:static}
+}
+
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+  <div class="h-top">
+    <div class="h-title">
+      <div class="issue-badge">第 075 期</div>
+      <h1 style="margin-top:12px">每日 Sensing 情报日报 <span class="dot">·</span> 电视 / CP / Web / Media / AI</h1>
+      <div class="h-sub">2026 年 12 月 22 日（星期二） · 面向三星电视高级产品经理 · 核心追踪在前，背景参考在后</div>
+    </div>
+    <div class="stats">
+      <div class="stat core"><div class="lbl">核心追踪 A–E</div><div class="num">18</div><div class="sub">约 70% 篇幅 · A 板块 8 条</div></div>
+      <div class="stat bg"><div class="lbl">背景参考 F–H</div><div class="num">8</div><div class="sub">约 30% 篇幅 · 补课性质</div></div>
+    </div>
+  </div>
+</div>
+</header>
+
+<div class="wrap">
+
+<nav>
+  <div class="nav-l1">
+    <span class="g1">【核心追踪】</span>
+    <a href="#A">A CP 应用</a><a href="#B">B Web 引擎</a><a href="#C">C 外设输入</a><a href="#D">D 多媒体与 DRM</a><a href="#E">E 低端机型参数</a>
+    <span class="g2" style="margin-left:10px">【背景参考】</span>
+    <a href="#F">F 电视产业</a><a href="#G">G Web 标准化</a><a href="#H">H AI</a>
+  </div>
+  <div class="nav-sep"></div>
+  <div class="nav-l2">
+    <a href="#A">YouTube TV Multiview</a><span class="sep">·</span>
+    <a href="#A">Netflix 家长控制/直播</a><span class="sep">·</span>
+    <a href="#B">Chrome M160 / 引擎代差</a><span class="sep">·</span>
+    <a href="#C">Gamepad WD</a><span class="sep">·</span>
+    <a href="#D">DRM 安全等级门槛</a><span class="sep">·</span>
+    <a href="#E">雷鸟 27 款 SKU</a><span class="sep">·</span>
+    <a href="#H">Gemini Helium / Vision AI</a>
+  </div>
+</nav>
+
+<div class="zone">
+  <div class="zone-head">
+    <div><h2>核心追踪</h2><div class="zh-sub">CP 应用 / Web 引擎 / 外设输入 / 多媒体与 DRM / 低端机型参数</div></div>
+  </div>
+  <div class="zone-note">本区占全篇约 70%，其中 A（CP 应用与流媒体 Feature）为最高优先级板块、单独占约 25%。每条均标注首发平台与区域、设备能力要求、厂商认证状态与重要/状态标签。</div>
+
+      <section class="block" id="A">
+      <div class="block-head"><span class="code">A</span><h3>CP 应用与流媒体 Feature</h3><span class="cnt">8 条选题</span></div>
+      <div class="grid">
+      <div class="card hot">
+        <div class="c-top"><span class="imp r">🔴 重点关注</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">YouTube TV 将于 2027 年 1 月后在更多设备停止 Multiview 支持（含 2023 款三星电视、Xbox Series S、Roku）</div>
+        <div class="meta"><span class="src">来源：9to5Google / PCMag / Stuff / TradingView（dpa-AFX）</span><span class="date">日期：2026-12-21</span></div>
+        <div class="sum">YouTube TV 已向部分用户推送提示：Multiview（同屏 2–4 路直播）「2027 年 1 月后将不再受支持」。受影响设备包括 Xbox Series S、一台 2023 款三星电视及 Roku 设备——这些都在其官网上仍标注为「受支持」。Google 未说明原因与确切机型清单。值得注意的是，Multiview 本来是服务端合流后下发单路视频、专为 overcoming 硬件限制设计，因此此次收紧指向 CP 对设备能力/维护成本的重新分级。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>YouTube TV App，美国为主；受影响含 2023 款 Samsung TV、Xbox Series S、Roku</div><div><b>设备能力要求：</b>官方未公布新门槛；推测与解码能力、App 版本与设备维护成本分级相关</div><div><b>厂商认证清单：</b>官网仍列「受支持」，实际 2027-01 后可能移出；需关注三星机型白名单变动</div></div>
+        <div class="impact"><span class="tag">影响：机型门槛</span><span class="tag">影响：平台能力</span>CP 正按设备能力/维护成本重新切分 multiview 权限，连较新（2023）机型也被划入受限。对三星：应核验自家 Tizen 机型在 YouTube TV 设备能力页的分级、multiview 对解码与内存的实际要求，并评估 2027 款机型的认证策略，避免新品上市即被 CP 降级。</div>
+        <div class="foot-link"><a href="https://9to5google.com/2026/12/21/youtube-tv-multiview-january-2027-ending-older-devices/" target="_blank" rel="noopener">9to5Google</a><a href="https://www.pcmag.com/news/youtube-tv-is-dropping-multiview-support-on-some-devices" target="_blank" rel="noopener">PCMag</a><a href="https://www.stuff.tv/news/youtube-tv-multiview-going-away" target="_blank" rel="noopener">Stuff</a><a href="https://www.tradingview.com/news/dpa_afx:4186d2ecd4943:0-youtube-to-reportedly-remove-multiview-on-some-devices/" target="_blank" rel="noopener">TradingView</a></div>
+      </div>
+      <div class="card hot">
+        <div class="c-top"><span class="imp r">🔴 重点关注</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">Netflix 家长控制新增「整体系列屏蔽」（franchise blocking）：一次过滤整套 IP</div>
+        <div class="meta"><span class="src">来源：Kalkine Media / GamesNFans（家长控制横评，经转载整理）</span><span class="date">日期：2026-12-18</span></div>
+        <div class="sum">Netflix 在其家长控制中上线按「整套系列/ franchise」一键屏蔽的能力，家长可一次性过滤某个 IP 的全部内容，而非逐条设置。属账号/Profile 层的内容发现与分级功能，媒体以财经/评测视角报道，官方 TV 端交互细节未完整披露。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Netflix 账号/Profile 设置，未限定单一区域；TV 端继承账号设置</div><div><b>设备能力要求：</b>需较新客户端支持 Profile 与内容分级联动，未公布内存/DRM 门槛</div><div><b>厂商认证清单：</b>沿用现有 Netflix 认证机型，无新增 TV 认证公告</div></div>
+        <div class="impact"><span class="tag">影响：功能路标</span><span class="tag">影响：儿童模式</span>内容发现层的「按系列屏蔽」要求 TV 端 Profile 体系、内容分级与遥控器焦点导航联动。对三星：可将该交互纳入 2027 Vision AI 儿童模式与 Profile 能力对标，关注是否需平台级内容分级 API 配合。</div>
+        <div class="foot-link"><a href="https://kalkinemedia.com/us/stocks/growth/netflix-nasdaqnflx-lets-parents-block-entire-franchises-with-a-smart-filter" target="_blank" rel="noopener">Kalkine Media</a><a href="https://www.gamesnfans.tv/blog/ott-parental-controls" target="_blank" rel="noopener">GamesNFans</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">Netflix 圣诞直播矩阵加密：NFL 双赛 + 六王赛网球直播</div>
+        <div class="meta"><span class="src">来源：FOX29 / HelpMeBinge / Best of Netflix</span><span class="date">日期：2026-12-16 至 12-21</span></div>
+        <div class="sum">Netflix 12 月 25 日直播 NFL 圣诞双赛（包装工 vs 熊、比尔斯 vs 野马），各套餐均含直播但可能插播广告；另在利雅得直播六王赛（Six Kings Slam）网球表演赛。圣诞周 Netflix 还集中上线 30 部新内容。直播日历持续加密，延续其体育/事件直播战略。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Netflix 全球/美国，智能电视等较新设备可看直播</div><div><b>设备能力要求：</b>需更新至最新 App；直播支持暂停/回看/跳回直播，较老设备延后点播</div><div><b>厂商认证清单：</b>沿用 Netflix 直播设备支持列表，无新增 TV 认证公告</div></div>
+        <div class="impact"><span class="tag">影响：体育路标</span><span class="tag">影响：认证门槛</span>顶级赛事直播持续抬高 TV 端码率阶梯、起播时延与逐设备认证门槛。对三星：应把圣诞 NFL/六王赛的实际码率与设备表现纳入 2027 直播能力验证，并评估 Samsung TV Plus 免费体育与 Netflix 付费直播的竞合。</div>
+        <div class="foot-link"><a href="https://www.fox29.com/sports/stream-holiday-nfl-nba-games-2026" target="_blank" rel="noopener">FOX29</a><a href="https://helpmebinge.com/christmas-football-channel" target="_blank" rel="noopener">HelpMeBinge</a><a href="https://best-of-netflix.com/the-five-biggest-updates-from-netflix-this-week-december-3" target="_blank" rel="noopener">Best of Netflix</a></div>
+      </div>
+      <div class="card hot">
+        <div class="c-top"><span class="imp r">🔴 重点关注</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">Monster Jam Channel 上线 Samsung TV Plus（美国，频道 2555，24/7 免费）</div>
+        <div class="meta"><span class="src">来源：PR Newswire（一手新闻稿）</span><span class="date">日期：2026-12-21</span></div>
+        <div class="sum">Monster Jam Channel 在美国登陆 Samsung TV Plus（频道 2555），提供全天候免费赛车/娱乐内容。新闻稿披露 Samsung TV Plus 已达约 1 亿 MAU、覆盖 30 国、5000+ 频道，2025 年流媒体观看时长同比增长 25%，凸显三星自有 FAST 平台规模。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Samsung TV Plus 美国，频道 2555，24/7 免费</div><div><b>设备能力要求：</b>Samsung TV Plus 自带，无额外内存/DRM 门槛</div><div><b>厂商认证清单：</b>三星自有平台内容，不适用第三方 CP 认证</div></div>
+        <div class="impact"><span class="tag">影响：平台能力</span><span class="tag">影响：自有服务</span>FAST 频道与自有平台是三星 VD/DA「服务收入」战略的核心抓手。对三星：1 亿 MAU / 5000+ 频道的规模可用作对 CP 的议价筹码；建议把体育/赛车类 FAST 频道作为差异化内容标签，并评估其在低端机上的内存占用优化。</div>
+        <div class="foot-link"><a href="https://www.prnewswire.com/news-releases/monster-jam-channel-launches-on-samsung-tv-plus-bringing-free-247-motorsports-action-to-us-viewers-302972978.html" target="_blank" rel="noopener">PR Newswire</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">MVP / PFL 拳赛 prelims 圣诞夜免费登陆 The Roku Channel、Pluto TV、Samsung TV Plus</div>
+        <div class="meta"><span class="src">来源：Most Valuable Promotions（一手新闻稿）</span><span class="date">日期：2026-12-21</span></div>
+        <div class="sum">Jake Paul vs. Cédric Doumbé 的 prelims（含三场世界冠军战）将于 12 月 24 日免费登陆 The Roku Channel、Pluto TV 与 Samsung TV Plus。属 FAST/免费直播发行，三星 TV Plus 再次作为首发免费分发渠道之一。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>The Roku Channel / Pluto TV / Samsung TV Plus，美国免费直播</div><div><b>设备能力要求：</b>FAST 直播，无额外门槛；对起播时延与并发流有基础要求</div><div><b>厂商认证清单：</b>平台内容合作，不适用第三方 CP 认证</div></div>
+        <div class="impact"><span class="tag">影响：平台能力</span><span class="tag">影响：体育竞合</span>FAST 免费体育赛事成为 CP 与平台争夺直播流量的新战场。对三星：TV Plus 作为首发免费渠道可强化用户心智，需评估免费直播的带宽/转码成本与广告变现能力，形成与付费体育的差异定位。</div>
+        <div class="foot-link"><a href="https://www.mostvaluablepromotions.com/jake-paul-vs-cedric-doumbe-free-prelims-how-to-watch" target="_blank" rel="noopener">Most Valuable Promotions</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">ESPN on Disney+ 圣诞体育包（菲律宾）：NBA / NFL / UFC 密集赛程</div>
+        <div class="meta"><span class="src">来源：Philstar（菲律宾主流媒体）</span><span class="date">日期：2026-12-22</span></div>
+        <div class="sum">Disney+ 在菲律宾推出 ESPN 圣诞体育包，覆盖 NBA、NFL、UFC 等密集赛事。延续 ESPN 内容并入 Disney+ 的区域整合路径，是「ESPN Unlimited 整合」在东南亚市场的具体落地。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Disney+ 菲律宾，ESPN 品牌区/体育包</div><div><b>设备能力要求：</b>需支持 ESPN 直播与多赛事并发的较新 TV 客户端，未公布明确门槛</div><div><b>厂商认证清单：</b>Disney+ 现有认证机型为准，无新增 TV 认证公告</div></div>
+        <div class="impact"><span class="tag">影响：区域策略</span><span class="tag">影响：体育整合</span>ESPN 内容并入 Disney+ 的区域化推进，意味着单一 App 内多直播流与多机位能力需求上升。对三星：需关注 Disney+/ESPN 在 TV 端的直播并发与内存占用，作为 2027 平台能力规划输入。</div>
+        <div class="foot-link"><a href="https://www.philstar.com/sports/2026/12/22/2578321/espn-disney-christmas-package" target="_blank" rel="noopener">Philstar</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-rumor">未证实传闻</span></div>
+        <div class="c-title">Netflix 云游戏 / Games on TV 策略分析持续；GTA VI 经 Xbox Cloud Gaming 登陆三星电视</div>
+        <div class="meta"><span class="src">来源：FeedTheHerd / Kasba（转引 Hindustan Times，二手）</span><span class="date">日期：2026-12-18 至 12-21</span></div>
+        <div class="sum">媒体分析称 Netflix TV 云游戏与 Playground 策略逐步验证；另有报道指 GTA VI 可经 Xbox Cloud Gaming 在三星智能电视上游玩，需兼容 TV/手柄/≥20Mbps 网络。两类信息均为二手分析/媒体转述，官方 TV 端落地与机型清单未证实。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Netflix Games / Samsung Gaming Hub + Xbox Cloud Gaming，区域未明确</div><div><b>设备能力要求：</b>云游戏需低延迟链路、蓝牙手柄映射与稳定带宽；具体门槛未官方确认</div><div><b>厂商认证清单：</b>Gaming Hub 认证机型为准，完整清单未官宣</div></div>
+        <div class="impact"><span class="tag">影响：云游戏</span><span class="tag">影响：手柄链路</span>云游戏对 TV 端手柄映射、低延迟链路与 Gamepad API 提出能力诉求。对三星：应核验 Gaming Hub 在云游戏场景下的手柄兼容表与输入时延，跟踪 Netflix 云游戏是否延伸至 TV/CT 端（当前未证实，不作规划输入）。</div>
+        <div class="foot-link"><a href="https://feedtheherd.org/article/is-netflix-gaming-finally-paying-off-tv-cloud-games-playground-strategy-breakdown" target="_blank" rel="noopener">FeedTheHerd</a><a href="https://kasba.co.in/en/story/gta-6-without-a-console-stream-it-on-a-samsung-smart-tv-via" target="_blank" rel="noopener">Kasba</a></div>
+      </div>
+      <div class="card low">
+        <div class="c-top"><span class="imp g">⚪ 背景参考</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">韩国本地 CP：TVING / Wavve 无重大官方更新；TVING V26.52.01 仅见第三方 APK 站</div>
+        <div class="meta"><span class="src">来源：Raondr OTT 榜单 / Downxia（第三方 APK 站，未经证实）</span><span class="date">日期：2026-12-21</span></div>
+        <div class="sum">本期未检索到 TVING / Wavve / Coupang Play / Watcha 的官方重大更新或合并进展。仅第三方 APK 站出现 TVING V26.52.01 版本条目与韩国 OTT 内容榜单，均非一手来源，不作规划输入。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>—（本期无权威一手信息）</div><div><b>设备能力要求：</b>—</div><div><b>厂商认证清单：</b>—</div></div>
+        <div class="impact"><span class="tag">影响：待核验</span>韩国 CP 无官方新动态，维持观察。对三星：TVING/Wavve 合并与体育独家版权归属仍待官方渠道核验，暂以背景资料处理，避免据第三方 APK 站误判版本节奏。</div>
+        <div class="foot-link"><a href="https://ott.raondr.com/en/rankings/total/series" target="_blank" rel="noopener">Raondr OTT 榜单</a><a href="https://m.downxia.com/downinfo/425289.html" target="_blank" rel="noopener">Downxia（第三方）</a></div>
+      </div>
+      </div>
+
+    </section>
+      <section class="block" id="B">
+      <div class="block-head"><span class="code">B</span><h3>TV 端 Web 引擎与运行时</h3><span class="cnt">3 条选题</span></div>
+      <div class="grid">
+      <div class="card hot">
+        <div class="c-top"><span class="imp r">🔴 重点关注</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">Chrome Stable 160.0.8195.45 发布；12 月累计 754 项修复、50 项 Critical</div>
+        <div class="meta"><span class="src">来源：Patchletter / OPGuardian / CybersecureToday</span><span class="date">日期：2026-12-17</span></div>
+        <div class="sum">Chrome Stable 版本推进至 160.0.8195.45（另见 160.0.8195.19）。安全媒体统计 12 月 Chrome 修复达 754 项、其中 50 项 Critical，涉及 ANGLE use-after-free、GPU 输入验证、Skia UAF（如 CVE-2026-141785 等）。V8/Tint 相关漏洞仍是重点。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Chrome Stable 桌面/安卓，全球</div><div><b>设备能力要求：</b>—（引擎版本门槛）</div><div><b>厂商认证清单：</b>—</div></div>
+        <div class="impact"><span class="tag">影响：引擎版本</span><span class="tag">影响：安全回迁</span>M160 密集安全修复对TV 端运行时构成回迁压力。对三星：需以 Chrome for Testing 官方 JSON 跟踪 Stable 160 精确版本与 CVE，重点核验 ANGLE/GPU/Skia 修复是否回迁 Tizen Web Engine（Tizen 10.0=M130，代差约 2 个大版本）。</div>
+        <div class="foot-link"><a href="https://patchletter.com/it/software/google-chrome" target="_blank" rel="noopener">Patchletter</a><a href="https://opguardian.com/en/chrome-159-754-fixes-december" target="_blank" rel="noopener">OPGuardian</a><a href="https://cybersecuretoday.com/topics/cve-2026-141785" target="_blank" rel="noopener">CybersecureToday</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">智能电视 Chromium 代差对照：Tizen 2026（10.0）= M130，LG webOS 26 = M132</div>
+        <div class="meta"><span class="src">来源：RobusTest（按厂商规格整理，经转载整理）</span><span class="date">日期：2026-12（持续）</span></div>
+        <div class="sum">RobusTest 汇总 2014–2026 年三星 Tizen 与 LG webOS 各机型年的 Chromium 版本：2026 款 Tizen 对应 M130、webOS 对应 M132；2025 款分别为 M120。两家厂商均公开引擎版本，但三星 Tizen 11.0（疑对应 M14x）官方里程碑口径仍缺位。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Samsung Tizen / LG webOS 按机型年对照</div><div><b>设备能力要求：</b>引擎代差直接影响新 CSS/媒体 API 可用性</div><div><b>厂商认证清单：</b>—</div></div>
+        <div class="impact"><span class="tag">影响：引擎代差</span><span class="tag">影响：平台能力</span>TV 引擎普遍落后桌面 2 个大版本左右，影响新 Web API 与兼容策略。对三星：应以该对照表作为 WebApp 兼容性基线，明确哪些 CSS/媒体能力可在 2026 机型上使用；Tizen 11.0 里程碑需内部求证。</div>
+        <div class="foot-link"><a href="https://robustest.com/blog/smart-tv-chromium-version-by-model-year" target="_blank" rel="noopener">RobusTest</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">Electron 版本修复 V8 JSON.parse 漏洞（CVE-2026-143945）</div>
+        <div class="meta"><span class="src">来源：IdeaExecution</span><span class="date">日期：2026-12</span></div>
+        <div class="sum">Electron 系列版本（45.8.2 / 44.13.3 / 43.10.1 一线）修复了源自 Node.js JSON.parse 的 V8 缺陷，影响运行在 macOS 上的 Electron 应用。该漏洞链与 Chromium/V8 共用，提示 CP 自研工具链与桌面客户端的运行时风险。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Electron 桌面运行时，跨平台</div><div><b>设备能力要求：</b>—</div><div><b>厂商认证清单：</b>—</div></div>
+        <div class="impact"><span class="tag">影响：工具链</span><span class="tag">影响：安全</span>CP 自研播放器/工具链若采用 Electron，需跟进升级。对三星：与 TV 交付形态（Web App 包）关联有限，但需在开发者支持层面提示 CP 保持 Electron/Chromium 依赖的及时更新。</div>
+        <div class="foot-link"><a href="https://www.ideaxecution.com/electron-apps-mac-json-parse-cve-2026-143945-check" target="_blank" rel="noopener">IdeaExecution</a></div>
+      </div>
+      </div>
+
+    </section>
+      <section class="block" id="C">
+      <div class="block-head"><span class="code">C</span><h3>外设与输入</h3><span class="cnt">2 条选题</span></div>
+      <div class="grid">
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-test">灰度测试中</span></div>
+        <div class="c-title">W3C Gamepad Working Draft（11-19）纳入触控面与输出控制（output controls / haptics）</div>
+        <div class="meta"><span class="src">来源：W3C TR / WebApps WG 邮件列表</span><span class="date">日期：2026-11-19（WD）</span></div>
+        <div class="sum">W3C Gamepad 规范 Working Draft（2026-11-19）包含触控面（touch surfaces）与输出控制（震动/自适应扳机等 output controls）；WebApps WG 章程细化将 Gamepad Haptics 列为与 Immersive Web WG 的联合交付项。规范仍在 WD 阶段，尚未进入 CR。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>W3C 规范草案，浏览器实现进度不一</div><div><b>设备能力要求：</b>需平台提供输出控制 webapi；TV WebApp 多走 Tizen 原生 webapi</div><div><b>厂商认证清单：</b>—</div></div>
+        <div class="impact"><span class="tag">影响：输入标准</span><span class="tag">影响：手柄</span>震动/自适应扳机等输出能力标准化，为 TV 端游戏化交互铺路。对三星：需确认 TV WebApp 走 Tizen 原生 webapi 而非 WebHID/WebView 的能力边界，规划手柄输出能力在 Tizen.TV.Accessory 的落地节奏。</div>
+        <div class="foot-link"><a href="https://www.w3.org/TR/gamepad/" target="_blank" rel="noopener">W3C Gamepad</a><a href="https://lists.w3.org/Archives/Public/public-webapps/2026OctDec/0034.html" target="_blank" rel="noopener">WebApps WG 章程</a></div>
+      </div>
+      <div class="card low">
+        <div class="c-top"><span class="imp g">⚪ 背景参考</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">三星智能遥控协议社区参考：BLE HID-over-GATT、厂商报告、mSBC 语音、DFU OTA</div>
+        <div class="meta"><span class="src">来源：GitHub 社区（samsung-tv-root，非官方）</span><span class="date">日期：2026-12（持续）</span></div>
+        <div class="sum">社区整理的 Samsung Smart Remote 协议参考显示其采用 BLE HID-over-GATT、厂商自定义报告、mSBC 语音通道与 DFU OTA 升级。属社区逆向资料，非三星官方披露，仅供背景参考；另有火山引擎文章讨论现代电视蓝牙遥控常用配置文件。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>社区逆向资料，非官方</div><div><b>设备能力要求：</b>BLE / HID-over-GATT / mSBC 语音</div><div><b>厂商认证清单：</b>—</div></div>
+        <div class="impact"><span class="tag">影响：外设协议</span>遥控协议与固件升级（DFU OTA）是外设安全与体验的基础。对三星：官方能力边界仍以 Tizen.TV.Accessory / TizenFX 为准，社区资料仅作背景，不作规划输入。</div>
+        <div class="foot-link"><a href="https://github.com/ngxson/samsung-tv-root/blob/master/samsung-remote/REMOTE_PROTO.md" target="_blank" rel="noopener">GitHub 协议参考</a><a href="https://www.volcengine.com/article/5062778" target="_blank" rel="noopener">火山引擎文章</a></div>
+      </div>
+      </div>
+
+    </section>
+      <section class="block" id="D">
+      <div class="block-head"><span class="code">D</span><h3>多媒体与 DRM</h3><span class="cnt">3 条选题</span></div>
+      <div class="grid">
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">CMAF + cbcs 持续收敛为 one-package multi-DRM 默认；PlayReady / Widevine 双 DRM 为主</div>
+        <div class="meta"><span class="src">来源：Fora Soft / BlazingCDN / 腾讯云（经转载整理）</span><span class="date">日期：2026-12（持续）</span></div>
+        <div class="sum">多篇工程文章指向 CMAF + cbcs 作为「一次打包、多 DRM」的默认方案，配合 SPEKE/CPIX 密钥管理与 multi-key（音视频分离密钥）打包。Widevine（L1/L3）与 PlayReady（SL2000/SL3000）仍是 OTT 双 DRM 主力，AE3/CENC 兼容与仅解 cenc 的老设备内容可用性问题持续。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>OTT 行业通用工程实践</div><div><b>设备能力要求：</b>cbcs/cenc 解密、安全启动、HDCP 2.2 决定 4K/HDR 授权</div><div><b>厂商认证清单：</b>受 Netflix/Disney+/Prime Video 认证门槛约束</div></div>
+        <div class="impact"><span class="tag">影响：认证门槛</span><span class="tag">影响：封装工程</span>封装/DRM 方案直接影响哪些机型能上哪些 App。对三星：需核验 2027 机型对 cbcs/cenc、multi-key 与安全启动的支持，确保满足 CP 抬高的认证门槛；低端机（1–1.5GB）尤易被挡在 4K/HDR 之外。</div>
+        <div class="foot-link"><a href="https://www.forasoft.com/learn/video-streaming/articles-streaming/common-encryption-cenc" target="_blank" rel="noopener">Fora Soft CENC</a><a href="https://blog.blazingcdn.com/en-us/how-multi-drm-cdn-solutions-protect-video-streaming-platforms" target="_blank" rel="noopener">BlazingCDN Multi-DRM</a><a href="https://cloud.tencent.com/developer/article/2794884" target="_blank" rel="noopener">腾讯云 CENC</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">Widevine L1 / PlayReady SL3000 硬件安全等级仍是 4K/HDR 授权核心门槛</div>
+        <div class="meta"><span class="src">来源：多家 DRM 技术解读（经转载整理）</span><span class="date">日期：2026-12（持续）</span></div>
+        <div class="sum">技术解读普遍指出：4K/HDR 内容授权依赖 Widevine L1（硬件安全）与 PlayReady SL3000 等级，并要求 HDCP 2.2/2.3；L3/SL2000 仅能播放标清/高清。设备证书吊销列表（CRL）与 CDM 版本更新会影响存量机型的内容可用性。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>Widevine / PlayReady 全球 OTT 授权体系</div><div><b>设备能力要求：</b>L1/SL3000 + HDCP 2.2 为 4K/HDR 门槛；影响低端机档位</div><div><b>厂商认证清单：</b>Netflix/Disney+ 认证白名单按安全等级分级</div></div>
+        <div class="impact"><span class="tag">影响：认证门槛</span><span class="tag">影响：机型分档</span>安全等级门槛直接决定机型可播内容 4K/HDR 权益。对三星：需核验自家 Widevine CDM 版本与 L1 状态、PlayReady Server SDK 版本与 CRL 拉取（aka.ms/revinfo2），并跟踪仅解 cenc 老 TV 的内容可用性萎缩。</div>
+        <div class="foot-link"><a href="https://www.alibabacloud.com/help/en/vod/user-guide/overview-17/" target="_blank" rel="noopener">阿里云 DRM 概览</a><a href="https://blog.flicknexs.com/?p=23624/" target="_blank" rel="noopener">Flicknexs Multi-DRM</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">AV1 硬件支持与许可风险延续；MediaTek Pentonic 1000 支持 HEVC/AV1/AVS3/VVC</div>
+        <div class="meta"><span class="src">来源：Fora Soft / 114ic（芯片资料，经转载整理）</span><span class="date">日期：2026-12（持续）</span></div>
+        <div class="sum">AV1 硬件解码支持持续扩散（Android 14 起强制 AV1 解码），但专利许可风险仍被讨论；低端机缺 AV1 硬解将影响 YouTube/Netflix 等高效率编码内容。MediaTek Pentonic 1000 资料显示支持 HEVC、AV1、AVS3、VVC 及 MEMC，属中高端档位。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>SoC 硬解能力，全球</div><div><b>设备能力要求：</b>AV1 硬解影响高端码流；低端机缺失带来播放/功耗劣势</div><div><b>厂商认证清单：</b>—</div></div>
+        <div class="impact"><span class="tag">影响：codec</span><span class="tag">影响：SoC 档位</span>AV1 硬解成为中高端分水岭，低端机缺失将持续拉大体验差距。对三星：需权衡 AV1 专利成本与低端机硬解配置，跟踪 Pentonic 1000（VVC/AV1 硬解）等档位对入门 A55 缺 AV1 的替换关系。</div>
+        <div class="foot-link"><a href="https://www.forasoft.com/learn/video-encoding/articles/av1-state-2026" target="_blank" rel="noopener">Fora Soft AV1</a><a href="https://www.114ic.com/pentonic1000/se-2070093.html" target="_blank" rel="noopener">114ic Pentonic 1000</a></div>
+      </div>
+      </div>
+
+    </section>
+      <section class="block" id="E">
+      <div class="block-head"><span class="code">E</span><h3>中国低端 4K / UHD 机型参数</h3><span class="cnt">2 条选题</span></div>
+      <div class="grid single">
+      <div class="card hot">
+        <div class="c-top"><span class="imp r">🔴 重点关注</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">雷鸟鹏 6 SE / 鹏 7「27 款」入门 4K：55S68B-A / 55S78B-A，1,599 / 1,899 元</div>
+        <div class="meta"><span class="src">来源：腾讯新闻（电商促销价，商品页参数，未经实测）</span><span class="date">日期：2026-12-21</span></div>
+        <div class="sum">腾讯新闻报道雷鸟两款 55 英寸「27 款」入门机：鹏 6 SE（55S68B-A）到手 1,599 元，量子点、96% DCI-P3、5000:1 原生对比、400nit、60Hz（游戏模式 HDMI 1080p@120Hz、5.8ms、最高 180Hz 解码输入）、1.5GB+64GB、无开机广告；鹏 7（55S78B-A）国补 1,899 元，Mini LED 50–100 分区、7000:1 静态对比、1.5GB+64GB、Wi-Fi 6/BT5.4。均为商品页/促销口径参数，未经实测。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>中国市场，55 英寸入门档（另有 65 英寸版）</div><div><b>设备能力要求：</b>1.5GB 内存 + 60Hz 为主，游戏模式 1080p120 属插值/信号输入能力</div><div><b>厂商认证清单：</b>—（入门机内存档决定多任务与 CP 认证）</div></div>
+        <div class="impact"><span class="tag">影响：竞品对标</span><span class="tag">影响：成本</span>1,599–1,899 元即可获得 1.5GB+64GB + 量子点/ Mini LED，低端配置军备竞赛加剧。对三星：需用「真实刷新率 + 认证能力 + 长期流畅度」做对标话术；「180Hz 解码输入」不等于原生 180Hz 显示，须在参数口径中标注区分。</div>
+        <div class="foot-link"><a href="https://news.qq.com/rain/a/20261221A08LEB00" target="_blank" rel="noopener">腾讯新闻</a></div>
+      </div>
+      <div class="card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-live">已正式发布</span></div>
+        <div class="c-title">国补 12-31 收官 + 12 月面板结构性分化：中大尺寸小幅上调，2027 政策未定</div>
+        <div class="meta"><span class="src">来源：惠州新闻 / 大众网 / CINNO Research（经转载整理）</span><span class="date">日期：2026-12-21</span></div>
+        <div class="sum">多地提示家电国补 2026 年 12 月 31 日收官（按售价 15%、单件最高 1,500 元）；2027 政策尚无全国统一口径，仅有「优化」信号与地方筹备通知。面板端 CINNO 预测 12 月 32″–50″持平、55″/65″/85″各涨 1 美元、75″涨 2 美元，高世代稼动率回落至约 80%；Omdia 预计 65″LCD 生产成本同比涨 6.5%。</div>
+        <div class="kv"><div><b>首发平台与区域：</b>中国国补政策 + 全球 LCD TV 面板报价</div><div><b>设备能力要求：</b>—</div><div><b>厂商认证清单：</b>—</div></div>
+        <div class="impact"><span class="tag">影响：成本</span><span class="tag">影响：定价</span>补贴收官 + 面板成本上行，2027 入门机失去价格锚，品牌或以「降内存/降刷」保利润。对三星：需采集 1 月第一周无补贴基线价，量化补贴透支；面板口径（持平 vs 上调 $1–2）按来源双值并列使用。</div>
+        <div class="foot-link"><a href="http://www.huizhou.cn/news/zh/202612/t20261221_1670557.htm" target="_blank" rel="noopener">惠州新闻</a><a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkctzrp4941852.shtml" target="_blank" rel="noopener">CINNO / 新浪财经</a><a href="https://www.21jingji.com/article/20261210/herald/e0b38bad0ca89a21d50e0e1b8aa75b60.html" target="_blank" rel="noopener">21 经济网</a></div>
+      </div>
+      </div>
+
+    </section>
+      <section class="block" id="E-table">
+      <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>型号 SKU</th><th>尺寸 / 分辨率</th><th>RAM+ROM</th><th>SoC</th><th>刷新率</th><th>亮度 / 色域</th><th>接口</th><th>价格</th><th>口径冲突</th></tr></thead>
+        <tbody>
+          <tr><td class='sku'>雷鸟 55S68B-A（鹏6 SE 27款）</td><td>55″ / 4K UHD</td><td>1.5GB+64GB</td><td>未公开</td><td><span class='conflict'>60Hz ↔ 游戏模式 HDMI 1080p@120Hz（最高 180Hz 解码输入）</span></td><td>400nit / 96% DCI-P3</td><td>HDMI / 双扬声器20W</td><td>¥1,599（到手价）</td><td>刷新率口径</td></tr>
+          <tr><td class='sku'>雷鸟 55S78B-A（鹏7 27款）</td><td>55″ / 4K UHD</td><td>1.5GB+64GB</td><td>未公开</td><td>60Hz</td><td>400–600nit / 96% DCI-P3 · Mini LED 50–100 分区</td><td>Wi-Fi 6 / BT5.4</td><td>¥1,899（国补价）</td><td>—</td></tr>
+          <tr><td class='sku'>TCL 50V6C</td><td>50″ / 4K UHD</td><td>2GB+16GB</td><td>未公开</td><td>60Hz</td><td>— / Dolby Vision · MEMC · AV1/VP9</td><td>HDMI / Wi-Fi（商品页）</td><td>¥ 入门档（商品页快照）</td><td>商品页参数，未经实测</td></tr>
+          <tr><td class='sku'>雷鸟雀5 / TCL 55V8M（推荐榜口径）</td><td>55″ / 4K UHD</td><td>约 2GB+32GB</td><td>未公开</td><td>60Hz</td><td>—</td><td>—</td><td>¥1,199–1,999</td><td>渠道标注不一</td></tr>
+          <tr><td class='sku'>Redmi X 2026 款</td><td>55″ / 4K UHD</td><td>2GB+32GB</td><td>未公开</td><td>60Hz</td><td>—</td><td>—</td><td>¥1,199–1,999（SEO 来源）</td><td>二手来源，待核</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="tbl-cap">注：以上均为电商商品页 / 促销新闻 / 第三方参数站快照，<b>未经实测</b>；「口径冲突」项按不同渠道双值并列，不择一采信。「游戏模式 1080p@120Hz / 180Hz 解码输入」为信号输入与插值能力，<b>不等于原生刷新率</b>；SEO 聚合来源（Redmi X / 雷鸟雀5）具体参数待官方核实。</div>
+    </section>
+</div>
+
+<div class="zone">
+  <div class="zone-head bgzone">
+    <div><h2>背景参考</h2><div class="zh-sub">电视产业与市场 / Web 标准化 / AI 技术与 AI Agent</div></div>
+  </div>
+  <div class="zone-note">本区占全篇约 30%，为补课性质、不追求时效密度；默认重要程度最高到 🟡。机构数据若仅见于聚合站，已在来源标注「经转载整理」。</div>
+
+      <section class="block" id="F">
+      <div class="block-head"><span class="code">F</span><h3>电视产业与市场</h3><span class="cnt">3 条选题</span></div>
+      <div class="grid single">
+      <div class="ci card hot">
+        <div class="c-top"><span class="imp r">🔴 重点关注</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">TrendForce：3Q26 全球电视出货 4,794 万台（年减 3.6%），2026/2027 全年连两年下滑</div>
+        <div class="meta"><span class="src">来源：TrendForce 集邦咨询 / 工商时报 / 中时新闻网</span><span class="date">日期：2026-11-16 至 11-17</span></div>
+        <div class="sum">TrendForce：3Q26 全球电视品牌出货 4,794 万台（季增 2.8%、年减 3.6%）；Q4 预计季增 8%、年减 4%；2026 全年 1.9348 亿台（年减 1.4%），2027 进一步降至 1.9117 亿台（年减 1.2%）。三星 3Q 840 万台居首（年减 1.9%），TCL 748 万（+1.1%）、海信 745 万（-2.7%）。Mini LED 2026 出货预计 2,878 万台（+116%，渗透率近 15%），RGB Mini LED/Micro RGB 突破 200 万台。</div>
+        <div class="kv"><div><b>关键数据：</b>三星 Q3 840 万台 / 份额约 17.5%；TCL 15.6%、海信 15.5%</div><div><b>来源性质：</b>机构原始发布（TrendForce），多媒体转载一致</div></div>
+        <div class="impact"><span class="tag">影响：市场</span><span class="tag">影响：竞争格局</span>存储涨价与整机成本上升抑制需求，高端化（Mini LED/RGB）成主要对冲。对三星：份额领先但差距收窄，需以高端差异化与成本控制守住 2027 出货目标。</div>
+        <div class="foot-link"><a href="https://www.trendforce.cn/presscenter/news/20261116-13305.html" target="_blank" rel="noopener">TrendForce</a><a href="https://www.ctee.com.tw/news/20261117700661-430503" target="_blank" rel="noopener">工商时报</a></div>
+      </div>
+      <div class="ci card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">三星电视开始采购中国大陆芯片：晶晨进入供应链，2027 部分 FHD 入门机搭载</div>
+        <div class="meta"><span class="src">来源：韩媒 chosun（经微信公众号转载整理）</span><span class="date">日期：2026-12-11</span></div>
+        <div class="sum">据报道，晶晨（Amlogic）已进入三星电视供应链，双方进行软件适配，计划 2026 Q4 启动量产，2027 年部分 FHD 全高清入门三星电视将搭载晶晨 SoC。此前三星主控以自研、联发科、联咏为主。三星官方称不便核实单一零部件合作，最终机型与规模待官宣。属单源媒体报道，未证实。</div>
+        <div class="kv"><div><b>关键数据：</b>晶晨 Q4 量产，目标 2027 拿到可观份额</div><div><b>来源性质：</b>韩媒单源报道，经转载整理，官方未确认</div></div>
+        <div class="impact"><span class="tag">影响：供应链</span><span class="tag">影响：成本</span>引入大陆芯片是三星在存储涨价下的成本对冲。对三星（内部）：需核验晶晨平台在 TV Extension / 认证与画质链路上的适配状态，作为入门机 BOM 优化选项，但对外口径以官宣为准。</div>
+        <div class="foot-link"><a href="https://mp.weixin.qq.com/s?__biz=MzAxODkyNjQ4Ng==&mid=2247524451&idx=1" target="_blank" rel="noopener">微信公众号转载</a></div>
+      </div>
+      <div class="ci card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">面板 12 月结构性分化 + 上游成本倒逼：PCB/T-Con 涨价，65″成本同比 +6.5%</div>
+        <div class="meta"><span class="src">来源：CINNO Research / Omdia / 21 经济网（经转载整理）</span><span class="date">日期：2026-12-10 至 12-11</span></div>
+        <div class="sum">CINNO 预测 12 月 32″–50″持平（32/61/85 美元）、55″/65″/85″各涨 1 美元（111/164/286）、75″涨 2 美元至 219、98″/100″维持 405 美元；Omdia 预计 65″LCD 生产成本同比涨 6.5%。PCB Q4 涨 15–20%、T-Con 涨 25–30%，本轮涨价由成本倒逼而非需求拉动。</div>
+        <div class="kv"><div><b>关键数据：</b>55″ $111 / 65″ $164 / 75″ $219；稼动率回落至约 80%</div><div><b>来源性质：</b>机构数据经转载整理；与 TrendForce「成本 +4–7%」口径并行使用</div></div>
+        <div class="impact"><span class="tag">影响：成本</span><span class="tag">影响：面板</span>成本推动型涨价能否落地取决于品牌接受度。对三星：需按尺寸档位跟踪面板报价与 BOM 传导，低端机对面板/存储成本最敏感，优先评估 1 月提价与规格下调的权衡。</div>
+        <div class="foot-link"><a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkctzrp4941852.shtml" target="_blank" rel="noopener">新浪财经 CINNO</a><a href="https://www.21jingji.com/article/20261210/herald/e0b38bad0ca89a21d50e0e1b8aa75b60.html" target="_blank" rel="noopener">21 经济网</a></div>
+      </div>
+      </div>
+
+    </section>
+      <section class="block" id="G">
+      <div class="block-head"><span class="code">G</span><h3>Web 标准化与规范进展</h3><span class="cnt">2 条选题</span></div>
+      <div class="grid single">
+      <div class="ci card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">W3C 多项规范进入 Candidate Recommendation Draft：Media Queries L4、CSS Color L4、DIDs v1.1</div>
+        <div class="meta"><span class="src">来源：W3C TR（一手规范状态）</span><span class="date">日期：2026-12-07 至 12-18</span></div>
+        <div class="sum">W3C 近期发布多份候选推荐草案：Media Queries Level 4（12-18 CRD）、CSS Color Module Level 4（12-07 CRD）、Decentralized Identifiers v1.1（12-16 CR）、RDF 1.2 Semantics（12-17 CRD）。其中 Media Queries L4 与 CSS Color L4 与 TV WebApp 响应式布局与广色域直接相关。</div>
+        <div class="kv"><div><b>关键状态：</b>CRD / CR 阶段，尚未成为正式 Recommendation</div><div><b>来源性质：</b>W3C 一手规范状态页</div></div>
+        <div class="impact"><span class="tag">影响：标准进展</span><span class="tag">影响：WebApp</span>Media Queries L4 与 CSS Color L4 推进有利于 TV 端响应式与广色域呈现。对三星：应跟踪这两份规范的 CR 进度与 WPT 实现情况，作为 Tizen Web Engine 能力更新与 WebApp 设计规范的参考。</div>
+        <div class="foot-link"><a href="https://w3c.github.io/csswg-drafts/mediaqueries" target="_blank" rel="noopener">Media Queries L4</a><a href="https://www.w3.org/TR/2026/CRD-css-color-4-20261207/" target="_blank" rel="noopener">CSS Color L4</a></div>
+      </div>
+      <div class="ci card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">HbbTV 2.0.5 / DVB-I 推进：DRM、WebAssembly 成基线，AV1/VVC 可选；泰国评估采用</div>
+        <div class="meta"><span class="src">来源：HbbTV Developer Portal / 实时互动网 / ATSC（一手+转载）</span><span class="date">日期：2026-11 至 12-01</span></div>
+        <div class="sum">HbbTV 2.0.5（ETSI TS 102 796 V1.8.1，2026-09 正式发布）将 HbbTV DRM、WebAssembly 与 web 安全（HSTS/CSP2）列为强制基线，要求 PlayReady 或 Widevine 至少其一，AV1/VVC/HTTP3 为可选。Ocean Blue 为 2.0.5 测试套件新增 40 项测试（含 AV1/DRM/DVB-I）；HbbTV 协会 12-01 在曼谷与 NBTC/DVB 探讨泰国采用 HbbTV+DVB-I。ATSC 亦于 11-23 批准 A/343:2026 字幕标准。</div>
+        <div class="kv"><div><b>关键状态：</b>2.0.5 已由 ETSI 正式发布；TV 端采用因市场/代际而异</div><div><b>来源性质：</b>HbbTV/ATSC 一手 + 中文媒体转载</div></div>
+        <div class="impact"><span class="tag">影响：标准进展</span><span class="tag">影响：DRM 基线</span>HbbTV 2.0.5 把 DRM/WebAssembly 变基线、并强调共享浏览器引擎以节省内存。对三星：欧洲市场需评估 2.0.5 对 PlayReady/Widevine 与 WebAssembly 的要求，以及「单浏览器引擎支持多 HbbTV 版本」对内存受限机型的价值。</div>
+        <div class="foot-link"><a href="https://developer.hbbtv.org/news/thailand-explores-hbbtv-as-a-foundation-for-the-future-of-television" target="_blank" rel="noopener">HbbTV 泰国研讨</a><a href="https://www.nxrte.com/jishu/73343.html" target="_blank" rel="noopener">HbbTV 2.0.5 测试</a><a href="https://www.atsc.org/news/atsc-standards-update-new-documents-published-2/" target="_blank" rel="noopener">ATSC 标准更新</a></div>
+      </div>
+      </div>
+
+    </section>
+      <section class="block" id="H">
+      <div class="block-head"><span class="code">H</span><h3>AI 技术与 AI Agent</h3><span class="cnt">3 条选题</span></div>
+      <div class="grid single">
+      <div class="ci card hot">
+        <div class="c-top"><span class="imp r">🔴 重点关注</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">Google DeepMind 发布 Gemini Helium：主打更快更省，多智能体协同落地</div>
+        <div class="meta"><span class="src">来源：光明网 / AI 热报 / 17nas（媒体与榜单聚合，经转载整理）</span><span class="date">日期：2026-12-18 至 12-21</span></div>
+        <div class="sum">Google DeepMind 发布 Gemini Helium，提供 Minimal/Low/Medium/High/XHigh 五档思考强度（默认 High），官方称默认档即达上代最高智能评分、输出 token 减少 40%+，XHigh 档在 Intelligence Index v5.1 得约 55 分、与 Claude Opus 5.5 持平而成本约三分之一。演示中旗舰模型调度 25 个 Helium 智能体并行测试 3D WebGL2 游戏。具体分数来自第三方榜单聚合，待官方核实。</div>
+        <div class="kv"><div><b>关键点：</b>五档思考 + 多智能体并行；成本/延迟优化</div><div><b>来源性质：</b>主流媒体 + 榜单聚合，部分指标未官方确认</div></div>
+        <div class="impact"><span class="tag">影响：AI Agent</span><span class="tag">影响：成本曲线</span>「旗舰规划 + 小模型并行执行」的多智能体范式利好端云混合 AI。对三星：Vision AI Companion 的多助手策略可借鉴该分工，评估用低成本模型承担电视端高频任务、旗舰模型处理复杂规划，避免绑定单一供应商。</div>
+        <div class="foot-link"><a href="https://digital.gmw.cn/2026-12/21/content_39164520.htm" target="_blank" rel="noopener">光明网</a><a href="https://airebao.com/daily" target="_blank" rel="noopener">AI 热报</a></div>
+      </div>
+      <div class="ci card mid">
+        <div class="c-top"><span class="imp y">🟡 值得跟踪</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">三星 2026 电视线 Vision AI：NQ4 AI Gen2/Gen3、NQ8 AI Gen4 与多智能体 Companion</div>
+        <div class="meta"><span class="src">来源：三星官网 / NEXThs / GeekAnswers（厂商规格与二手整理）</span><span class="date">日期：2026-12（持续）</span></div>
+        <div class="sum">三星 2026 电视产品线规格显示：NQ4 AI Gen2（20 个神经网络）、Gen3（128 个）用于画质/音质优化，旗舰 NQ8 AI Gen4（约 1,024 个神经网络）强调物体级场景分析；Vision AI Companion 以多智能体提供视频/图像问答，另有 AI Generative Wallpaper、AI Sound Controller Pro（人声/音乐/音效三轨分离）等功能。部分参数来自二手整理，以官方为准。</div>
+        <div class="kv"><div><b>关键点：</b>端侧 NPU 神经网络规模 + 多智能体 Companion</div><div><b>来源性质：</b>厂商规格页 + 二手整理，规格以官方为准</div></div>
+        <div class="impact"><span class="tag">影响：端侧 AI</span><span class="tag">影响：产品定义</span>端侧 NPU 与 AI 功能持续下放，成为旗舰差异化核心。对三星（内部）：需把 Vision AI Companion 能力、神经网络规模与成本曲线纳入 2027 产品定义，明确哪些 AI 功能可下放至中端机型。</div>
+        <div class="foot-link"><a href="https://www.samsung.com/pt/business/tvs/qled-tv/qn80h-75-inch-neo-qled-4k-mini-led-smart-tv-tq75qn80hauxxc" target="_blank" rel="noopener">三星官网 QN80H</a><a href="https://www.samsung.com/sg/business/tvs/oled-tv/s95h-83-inch-4k-smart-tv-qa83s95haexxs/" target="_blank" rel="noopener">三星官网 S95H</a></div>
+      </div>
+      <div class="ci card low">
+        <div class="c-top"><span class="imp g">⚪ 背景参考</span><span class="status st-bg">背景资料</span></div>
+        <div class="c-title">大模型榜单持续迭代：多厂商新模型覆盖推理/代码/多模态</div>
+        <div class="meta"><span class="src">来源：BenchGecko / TechAIHub / 17nas（榜单聚合，经转载整理）</span><span class="date">日期：2026-12-21</span></div>
+        <div class="sum">多家 LLM 榜单出现新一代模型（Claude、GPT、Gemini、Qwen、DeepSeek、Kimi 等），覆盖推理、代码、多模态维度；不同榜单口径差异大，排名与指标均来自聚合站而非一手厂商发布，仅作背景参考。</div>
+        <div class="kv"><div><b>来源性质：</b>聚合榜单，经转载整理；具体指标待官方核实</div></div>
+        <div class="impact"><span class="tag">影响：背景参考</span>模型侧「更快更便宜」利好端云混合 AI。对三星：持续评估新模型成本/能力曲线，避免绑定单一供应商；榜单数据仅作背景，不作规划输入。</div>
+        <div class="foot-link"><a href="https://benchgecko.ai/benchmark/aa-intelligence-index-v5-1" target="_blank" rel="noopener">BenchGecko</a><a href="https://17nas.com/llm-leaderboard.php?lang=zh-TW&rows=all" target="_blank" rel="noopener">17nas</a></div>
+      </div>
+      </div>
+
+    </section>
+</div>
+
+<footer>
+  <div class="f-row"><b>生成时间：</b>2026 年 12 月 22 日（星期二） 06:0x CST（云端定时任务）</div>
+  <div class="f-row"><b>选题统计：</b>26 条（核心 A–E 18 条 / 背景 F–H 8 条；A 板块 8 条）；WebSearch 检索 30 次（A–E 24 次 / F–H 6 次，满足 ≥26 / A–E ≥18 / F–H ≤8）。</div>
+  <div class="f-row"><b>数据来源说明：</b>每条情报均附真实来源链接。标注「经转载整理」者为二手/聚合站转述，非一手发布；机构数据口径冲突（如面板持平 vs 上调 $1–2）与 SKU 参数口径冲突均双值并列、不择一采信；E 板块商品页参数未经实测；传闻类信息（如晶晨入链、GTA VI 云游戏、Netflix 云游戏 TV 端）已标注「未证实传闻/单源报道」，不作为规划输入。</div>
+  <div class="f-row"><b>下期预告：</b>核验 YouTube TV Multiview 2027-01 受限机型清单是否含更多三星电视、Netflix 家长控制 TV 端交互与认证门槛、Chrome M160 CVE 是否回迁 Tizen 运行时与 Tizen 11.0 官方里程碑、W3C Gamepad WD 输出控制向 CR 推进、PlayReady CRL/Widevine CDM 吊销对机型影响、雷鸟 27 款 SKU 口径复核与 1 月第一周无补贴基线价、Gemini Helium 官方指标与三星 2027 AI TV 规格。</div>
+  <div class="disclaimer">重要程度图例：🔴 重点关注 / 🟡 值得跟踪 / ⚪ 背景参考。状态图例：已正式发布 / 灰度测试中 / 未证实传闻 / 背景资料。本报告为内部产品情报参考，涉及具体型号参数与 CP 功能状态以厂商官方口径为准。</div>
+</footer>
+
+</div>
+</body>
+</html>
