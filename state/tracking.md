@@ -78,8 +78,9 @@
 | 第 079 期 | 2026-12-26 | ✅ | ✅ | 云端定时任务；交付核对见「已知问题（追加）」；24 条选题（核心 17 / 背景 7），GitHub Pages 与邮件均通过 |
 | 第 080 期 | 2026-12-27 | ✅ | ✅ | 云端定时任务；27 条选题（核心 A7/B3/C2/D4/E3=19，背景 F3/G2/H3=8，核心 70.4%/背景 29.6%，A 约 25.9%，检索 30 次：A–E 27 / F–H 3，🔴重点 6 条，E 区 8 SKU 表）；三条主线：①**CP**——Netflix TV 派对游戏 Beta 约 20 国（手机 QR 当手柄、Game Controller 圣诞登顶英加免费 iPhone 榜）、YouTube TV Multiview 2027-01 停供弹窗扩散至 2023 款三星电视（与官方支持页口径冲突）、Samsung TV Plus《胡桃夹子》12/26 与《NANTA》2027/1/30 覆盖 30 国并支持 Multi-Cam + Eclipsa Audio、Netflix AI Discover 美国灰度、Netflix 官宣 2030/2034 世界杯美国转播权 + 圣诞 NFL 双赛、Disney+/Hulu 统一 App 仅低权威转载未证实、TVING/Wavve 合并僵持；②**引擎/输入/DRM**——Chromium 159 FileAPI UAF（CVE-2026-155242，CVSS 9.6，已有 PoC）与 Edge 159 回迁、Electron 45.8.0/46 beta、Tizen 版本对照无一手更新、WebHID 仅桌面 Chromium 而 TV 能力缺口、PlayReady 4.8 ECC 点验证 + EME v2 仍为 WD 且冲击 2020–2022 存量与入门档、AV2 v1.0.0 无硬件、CMAF/LL-HLS、Widevine L1/L3 门槛；③**机型/成本**——E 区 8 SKU 商品页参数（65V1Q-R Wi-Fi「2.4G vs 双频 WiFi6」口径冲突、55V1KD-R/75A3F 冲突沿用）、国补 12/31 收官、T982 芯片档位。**交付核对（核对时间 2026-12-27 06:09 CST）**——Contents API 推送 3 文件均 200/201（报告 201 新建 / 索引 200 更新 / 台账 200 更新）；GitHub Pages 首页 ✅（200/102097B，含第 080 期条目且旧「最新」徽标已移除）与报告详情页 ✅（第 4 次轮询约 75 秒返回 200/74548B，含「第 080 期」）；邮件 ✅（163 SMTP_SSL 465 一次成功 SEND_OK，HTML 附件 74548 字节，收件人 yanqing.lu@samsung.com，主题「每日情报日报 2026-12-27 · TV / CP / Web / Media / AI」，正文含 Pages 链接）。两项主交付均完成，按约定不推送告警，已知交付风险：无。 |
 | 第 081 期 | 2026-12-28 | ✅ | ✅ | 云端定时任务；27 条选题（核心 A7/B3/C2/D4/E3=19，背景 F3/G2/H3=8，核心 70.4%/背景 29.6%，A 约 25.9%，🔴重点 6 条，E 区 4 SKU 参数表，检索 30+ 次：核心 A–E ≥18 / 背景 F–H ≤8）；三条主线：①**CP**——《GTA VI》经 Samsung Gaming Hub / XBOX Cloud Gaming 首发 11 国（蓝牙手柄 + ≥20Mbps + 2021+ 部分机型），YouTube TV Multiview 2027-01 停供弹窗扩散至 2023 款三星电视与官方帮助页口径冲突，Samsung TV Plus《NANTA》30 国 Multi-Cam + Eclipsa Audio（IAMF）、Netflix TV 派对游戏 Beta 20 国（QR 第二屏、禁物理手柄）、Netflix NFL 圣诞直播画质投诉与 FIFA 免费 AVOD 12/28 答复节点、TVING/Wavve 价格冻结到期；②**引擎/输入/DRM**——Chrome 官方 159 稳定 / 160 Early Stable（0.5%）/ 161 Beta 对阵 Tizen 10.0=M130，Electron v46 beta / v45.8.2 与 TV WebApp 交付边界，W3C Gamepad WD 能力边界与物理手柄/手机第二屏双轨，PlayReady 4.8.1 aka.ms/revinfo2 + ECC 点验证、SVT-AV2 v0.1 与 CMAF cbcs/cenc 分档；③**机型/成本**——国补 12/31 24:00 关资格校验、REDMI L43RD-AP 1.5GB+32GB ¥1,499 与 65V1Q-R / 55V1KD-R / 55S68B 冲突表，TrendForce 12 月面板持平 / Q4 采购 -7%、1Q27 消费 DRAM 持平与 NAND/eMMC 转跌。交付核对（2026-12-28 06:1x CST）——GitHub Pages 首页与详情页均 200（详情页第 3 次轮询约 50 秒生效）；163 SMTP_SSL 465 一次成功 SEND_OK，HTML 附件 84028 字节；两项均成功，告警未触发。 |
+| 第 082 期 | 2026-12-29 | ⏳ | ⏳ | 云端定时任务；核心 A–E 20 条（A 7 / B 4 / C 3 / D 4 / E 2）+ 背景 F–H 8 条 = 28 条，🔴重点 7 条；三条主线：①Samsung TV Plus《NANTA》Multi-Cam+Eclipsa Audio（IAMF）、GTA VI 市场数口径冲突、Netflix 即点即玩小游戏、YouTube TV Cobalt/Multiview 冲突、Disney+ 直播整合与家庭限制、TVING KBO 长约；②Chrome 官方 Early Stable 160/Stable 159 定案、Tizen EMSS/WASM 实证、WebHID L0→L1、Shaka #11118 Widevine Entitlement licenses 按 CDM、RxPlayer #1949 SL3000 加密 AAC、TiVo OS 4K DRM 基线、SVT-AV2 v0.1 边界；③6 SKU 入门 4K 参数冲突表、国补 12/31 收官与面板/存储成本分化。交付核对完成后回写 ✅/❌。 |
 
-**下一期期号：第 082 期**（若本表已更新到更晚日期，请以表内最大期号 +1 为准）
+**下一期期号：第 083 期**（若本表已更新到更晚日期，请以表内最大期号 +1 为准）
 
 
 
@@ -173,6 +174,29 @@
 | 第 074 期 | 2026-12-21 | ✅ | ✅ | 云端定时任务；29 条选题（核心 A9/B4/C3/D4/E2=22 + E 表 9 SKU，背景 F3/G2/H2=7，核心约 76%/背景约 24%，A 板块 9 条，检索 ≥26 次：A–E ≥18 / F–H ≤8）；三条主线：①CP——Netflix AI Discover 正式发布 + 全新 TV 体验 Apple TV 首发 + 2030/2034 世界杯版权落地 + 圣诞 NFL/六王赛直播；②引擎/输入——Chrome M160 vs Tizen M130 代差 + V8 CVE 安全回迁 + Gamepad WD Output controls/DualSense 能力矩阵；③多媒体/成本——PlayReady 4.8 CRL/Widevine CDM 吊销 + CMAF cbcs 单包 + 低端 SKU 1–2GB 内存/国补退坡。 |
 | 第 075 期 | 2026-12-22 | ✅ | ✅ | 云端定时任务；26 条选题（核心 A–E 18 / 背景 F–H 8；A 板块 8 条）；三条主线：YouTube TV Multiview 2027-01 后停供更多设备（含 2023 三星 TV）+ Netflix 家长控制整体系列屏蔽/圣诞直播 + Samsung TV Plus FAST 扩张；Chrome M160 密集安全修复 vs Tizen M130 代差 + Gamepad WD 输出控制 + DRM 安全等级门槛；雷鸟 27 款 1.5GB 入门机 + 国补收官/面板分化。 **交付核对（2026-12-22 06:1x CST）**——Contents API 推送：报告 201 新建 / 索引 200 更新 / 台账 200 更新；GitHub Pages 首页 ✅ 与报告详情页 ✅（第 4 次轮询均 200）；邮件 ✅（163 SMTP_SSL 465 一次成功 SEND_OK，收件人 yanqing.lu@samsung.com，附件 daily-briefing-2026-12-22.html）。**已知交付风险**：无。 |
 | 第 076 期 | 2026-12-23 | ✅ | ✅ | 云端定时任务；24 条选题（核心 A6/B3/C2/D4/E1=16 + E 区 3 SKU 表，背景 F2/G3/H3=8，核心约 70%/背景约 30%，A 板块占 25%，检索 27 次：A–E 23 / F–H 4，🔴重点 6 条）；三条主线：①CP——YouTube TV Multiview 2027-01 后停供更多设备（含 2023 三星 TV）、巴西法院禁 Disney+ 巴西 DV/HDR10+ 并赔偿订户、Netflix 评估常开频道/捆绑/短视频（法国 TF1 已运行）+ 圣诞 NFL 独播、Samsung TV Plus Monster Jam 24/7 频道；②引擎/输入/DRM——Chrome 160.0.8195.45（口径冲突）vs Tizen 10.0=M130 / webOS 26=M132、Electron 45.8.2、Gamepad Haptic promises 与 Tizen 蓝牙手柄配对、PlayReady 4.8 CRL 新 URL + AV1 硬解 88% / AV2 无硬件；③机型/成本——REDMI 电视 A Pro 43 2027 1.5GB+32GB ¥1499 领衔入门档缩水，TrendForce 12 月面板持平、Q4 采购季减 7%。**交付核对（2026-12-23 06:1x CST）**——Contents API 推送 3 文件均 200/201；Pages 首页 200、详情页第 3 次轮询约 50 秒返回 200；163 SMTP_SSL 465 一次成功 SEND_OK（HTML 附件 46707 字节，收件人 yanqing.lu@samsung.com）；两项主交付均完成，告警未触发。 |
+
+## 下期跟踪清单（第 082 期续）
+
+> 由 第 082 期 线索生成，供 第 083 期 优先核验。**核验前不得作为规划输入。**
+
+### 82.1 本期新增待验证（第 082 期）
+- **Samsung TV Plus《NANTA》（2027/1/30）逐机型白名单**：向 TV Plus 平台索取 30 国 Multi-Cam 与 Eclipsa Audio（IAMF）开关清单，核验 1.5GB/2GB 档多机位内存峰值、IAMF 内容 ↔ 立体声广告无缝切换与 TV+Soundbar 动态混音。
+- **Widevine CDM 版本表与 Entitlement licenses**：按 TV OEM 机型/年份建立 CDM 版本 × L1/L3 × TEE 白名单，核实 Shaka #11118 的 Fast Rotation 资产在 2020–2022 存量与 1.5GB/2GB 入门档上的可播性，并向 CP 确认 2027 是否规划 entitlement license 内容。
+- **PlayReady SL3000 加密 AAC 电视端类比验证**：复现 RxPlayer #1949 / Microsoft Q&A 的「加密 AAC 静音 + 视频冻结」路径，核验 TV 端音频外放、回音壁、耳机多端点切换与 HDCP 联动，要求 CP 提供 clear-audio / encrypted-audio 双版本测试资产。
+- **YouTube TV Cobalt 20+ 与 Multiview 2027-01 逐机型清单**：向 Google 核实 Cobalt 20+ 5.1 在三星/LG/Vizio 的认证机型，以及 2023 款三星电视是否列入 Multiview 停供名单；澄清官方帮助页「2018 年前」与弹窗口径冲突。
+- **《GTA VI》XBOX Cloud Gaming 市场数与广告支持口径**：对齐「英国 + 27 个其他市场」与巴西稿「29 国」脚注的逐国清单、Gaming Hub 2022+ / XBOX App 2021+ 具体 SKU 白名单与蓝牙手柄延迟实测。
+- **Netflix/FIFA 1/29 对 Netflix 的答复节点**：12/28 FIFA 截止日后跟踪正式函件，确认是否存在免登录 AVOD 流及其 TV 端 SSAI / 直播规格；同步核验 Netflix 美国安卓即点即玩小游戏是否扩至 TV 端。
+- **Disney+ 新版直播/DVR 与「I’m away」限额**：核验 100+ 频道 + 增强 DVR + STARZ/Paramount+ 增值包在 TV OEM 认证机型上的回归表现与家庭校验错误码，跟踪是否推出无旅行次数限制的高阶档。
+- **Tizen 11.0 Chromium 目标里程碑与 CVE 回迁 SLA**：在 1/4 The First Look 与平台侧对齐 M130 之后的 Chromium 目标、Chrome 159/160 高危 CVE（含 CVE-2026-155242）回迁窗口及 WebHID 权限模型。
+- **国补 12/31 收官后 1 月首周无补贴基线价**：采集 1.5GB/2GB 入门 4K SKU（含 50F295C-JN、43VR1S-PRO、65V1Q-R、55V1KD-R、55S68B-A、L55RB-RAE、L43RD-AP）价格弹性，复核内存/刷新率/Wi-Fi/亮度多组遗留参数冲突，并区分现货跌与合约涨的 BOM 口径。
+- **1/4 The First Look 2027 与 CES 2027**：核验代理式 AI / 多模态电视的内存、NPU 与用户同意治理门槛，以及三星/MOKA/海信 RGB Mini LED 与 TV SoC 直驱背光路线。
+
+### 82.2 沿用未闭环项（第 081 期续）
+- Netflix TV 派对游戏 Beta 20 国与 iOS 17/18 口径冲突、TV App「Games」标签兼容设备开关。
+- PlayReady 4.8.1 CRL（aka.ms/revinfo2）与 ECC 点验证（IsECCPatched / eccpatch）在存量机型的执行窗口。
+- TVING / Wavve 价格冻结 12/31 到期后的 1 月资费页与 KT Studio Genie 同意进展；KBO 2027–2031 新合同金额与 TV 端直播延迟指标。
+- SVT-AV2 v0.1 后续实时/HDR 元数据支持与 YouTube 2027 AV2 网页流计划；AV2 首批硬件商用时间（2027–2028）。
+- Google 托管 Widevine Cloud License Service 2027-04-13 结束对 CP 许可链路的影响。
 
 ## 下期跟踪清单（第 081 期续）
 
